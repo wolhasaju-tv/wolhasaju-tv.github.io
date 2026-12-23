@@ -1,0 +1,4485 @@
+<!DOCTYPE html>
+<html lang="ko" data-wide>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>월하사주 — 1:1 맞춤 사주 리포트</title>
+<meta name="description" content="사주팔자 원국·오행 분석부터 2027 정미년 신년운세·궁합까지, 달빛 아래 풀어 드리는 1:1 맞춤 사주 리포트.">
+
+<!-- ===== Open Graph / 카카오톡·인스타·스레드 링크 미리보기 ===== -->
+<!--
+  배포(GitHub Pages / Cloudflare Pages 등) 후 아래 og:image 와 twitter:image 의
+  content 를 실제 절대 URL 로 치환해 주세요.
+    예) https://<계정>.github.io/<저장소>/og-cover.jpg
+        https://<도메인>/og-cover.jpg
+  og:image:width / og:image:height 는 실제 og-cover.jpg 크기(1200×630)와 같습니다.
+-->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="월하사주">
+<meta property="og:title" content="월하사주 — 1:1 맞춤 사주 리포트">
+<meta property="og:description" content="사주팔자 원국·오행 분석부터 2027 정미년 신년운세·궁합까지, 달빛 아래 풀어 드리는 1:1 맞춤 사주 리포트.">
+<meta property="og:url" content="https://wolhasaju-tv.github.io/">
+<meta property="og:image" content="https://wolhasaju-tv.github.io/og-cover.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="한지 위 달빛과 소나무 산수화, 월하사주 1:1 맞춤 사주 리포트">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="월하사주 — 1:1 맞춤 사주 리포트">
+<meta name="twitter:description" content="사주팔자 원국·오행 분석부터 2027 정미년 신년운세·궁합까지">
+<meta name="twitter:image" content="https://wolhasaju-tv.github.io/og-cover.jpg">
+
+<!-- ===== 웹폰트 (일반 웹 브라우저용 CDN: 미니앱에서는 차단되던 외부 폰트) ===== -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Hahmlet:wght@100..900&amp;family=Nanum+Brush+Script&amp;family=Noto+Serif+KR:wght@400;600;700&amp;display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+/* ==========================================================================
+   A look of its own — 이 페이지를 세 가지로 상상해 보았다:
+   1) 韓紙 두루마리에 먹으로 적은 사주 첩 — 따뜻한 미색 한지, 먹빛 글자, 주사 낙관
+   2) 단청 금박 상자 — 짙은 솔빛 바탕 위 금선 장식
+   3) 밤하늘 별자리 원판 — 짙은 남색 위 은빛 눈금
+   고른 것: 1) 한지 두루마리 사주 첩.
+   바탕은 한지의 미색(#f2e8d5). 책을 읽듯 Hahmlet 세리프로 단정히 적고,
+   선·여백·낙관 도장만으로 격을 낸다. 다크 모드는 같은 종이에서 불을 끈
+   '밤 한지' — 먹빛 바탕(#14110d)에 촛불 같은 금빛/옅은 먹색 글자.
+   레이아웃: 위에 고정된 세 탭(홈 / 리포트 / 신청), 그 아래 홈은 오늘의 기운·이번 달 미리보기·추천 추가 풀이,
+   리포트는 한 권의 첩처럼 이어지는 챕터(一~五)와 재구매·단골 혜택, 낙관,
+   신청은 상품 사다리 5종·쿠폰·입금 안내·확인 모달로 이어진다. 모바일 세로 우선, 넓은 화면에서는 2단으로 펼침.
+   ========================================================================== */
+
+:root {
+  color-scheme: light dark;
+
+  /* paper & ink */
+  --paper: #f2e8d5;
+  --paper-2: #eadfc9;
+  --paper-3: #e0d3b9;
+  --paper-90: rgba(242, 232, 213, .9);
+  --card: rgba(255, 252, 244, .52);
+  --sheen: rgba(255, 255, 255, .38);
+  --ink: #221b13;
+  --ink-2: #5c4f3f;
+  --ink-3: #6e6250;
+  --line: rgba(34, 27, 19, .14);
+  --line-strong: rgba(34, 27, 19, .27);
+
+  /* cinnabar & gold */
+  --accent: #a3382c;
+  --accent-strong: #86291f;
+  --accent-soft: rgba(163, 56, 44, .09);
+  --gold: #b8934a;
+  --gold-text: #7d5a1c;
+  --gold-soft: rgba(184, 147, 74, .16);
+  --seal-bg: #a3382c;
+  --seal-fg: #fbf2e4;
+  --scrim: rgba(18, 12, 6, .58);
+
+  /* action button (contrast-checked both modes) */
+  --btn-bg: #a3382c;
+  --btn-bg-hover: #86291f;
+  --btn-fg: #fbf2e4;
+  --ok-bg: #2f6a45;
+  --ok-fg: #fbf2e4;
+
+  --focus: #1a5b93;
+  --shadow: 0 18px 50px rgba(40, 28, 12, .16);
+  --glow-gold: rgba(184, 147, 74, .18);
+  --glow-red: rgba(163, 56, 44, .07);
+
+  /* five elements (오행) — all ≥ 4.5:1 on paper */
+  --el-wood: #2f6a45;
+  --el-fire: #b0352b;
+  --el-earth: #8a5a14;
+  --el-metal: #58606e;
+  --el-water: #2a4f7c;
+
+  --font-sans: "Pretendard", -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+  --font-serif: "Hahmlet", "Noto Serif KR", "Apple SD Gothic Neo", "Batang", serif;
+  --font-brush: "Nanum Brush Script", "Hahmlet", cursive;
+
+  --maxw: 760px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --paper: #14110d;
+    --paper-2: #1c1712;
+    --paper-3: #28211a;
+    --paper-90: rgba(20, 17, 13, .9);
+    --card: rgba(255, 244, 224, .04);
+    --sheen: rgba(255, 244, 224, .045);
+    --ink: #efe4cf;
+    --ink-2: #b9aa91;
+    --ink-3: #8b7d67;
+    --line: rgba(239, 228, 207, .13);
+    --line-strong: rgba(239, 228, 207, .26);
+
+    --accent: #d96b5c;
+    --accent-strong: #eb8172;
+    --accent-soft: rgba(217, 107, 92, .13);
+    --gold: #c9a55a;
+    --gold-text: #d1af6d;
+    --gold-soft: rgba(201, 165, 90, .13);
+    --seal-bg: #b8432f;
+    --seal-fg: #fbf2e4;
+    --scrim: rgba(0, 0, 0, .68);
+
+    --btn-bg: #b8432f;
+    --btn-bg-hover: #a53a28;
+    --btn-fg: #fbf2e4;
+
+    --focus: #9dc9ff;
+    --shadow: 0 20px 60px rgba(0, 0, 0, .55);
+    --glow-gold: rgba(201, 165, 90, .11);
+    --glow-red: rgba(217, 107, 92, .05);
+
+    --el-wood: #8fc79e;
+    --el-fire: #f19386;
+    --el-earth: #e0bd77;
+    --el-metal: #c3cad6;
+    --el-water: #92bce6;
+  }
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html {
+  -webkit-text-size-adjust: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: 16px;
+  line-height: 1.65;
+  background-color: var(--paper);
+  background-image:
+    radial-gradient(1100px 520px at 12% -8%, var(--glow-gold), transparent 62%),
+    radial-gradient(900px 480px at 100% 2%, var(--glow-red), transparent 58%),
+    url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .42 0 0 0 0 .33 0 0 0 0 .2 0 0 0 .055 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  background-repeat: no-repeat, no-repeat, repeat;
+  background-size: auto, auto, 220px 220px;
+  -webkit-tap-highlight-color: transparent;
+}
+
+body.modal-open { overflow: hidden; }
+
+button, input, textarea, select { font: inherit; color: inherit; }
+button { cursor: pointer; }
+a { color: var(--accent); }
+
+:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+[hidden] { display: none !important; }
+
+/* ---------- top bar ---------- */
+.topbar {
+  position: sticky;
+  top: 0;
+  z-index: 40;
+  padding-top: env(safe-area-inset-top);
+  background: var(--paper-90);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
+}
+
+.topbar-inner {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 9px 16px;
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: none;
+}
+
+.brand-seal {
+  width: 30px;
+  height: 30px;
+  display: grid;
+  place-items: center;
+  background: var(--seal-bg);
+  color: var(--seal-fg);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 11px;
+  letter-spacing: .02em;
+  line-height: 1;
+  white-space: nowrap;
+  border-radius: 5px;
+  box-shadow: inset 0 0 0 1px rgba(251, 242, 228, .45);
+}
+
+.brand-name {
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: .95rem;
+  letter-spacing: .02em;
+  white-space: nowrap;
+}
+
+.segmented {
+  margin-left: auto;
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  flex: 0 1 320px;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 999px;
+}
+
+.seg-btn {
+  flex: 1 1 0;
+  min-height: 44px;
+  padding: 0 12px;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink-2);
+  font-weight: 600;
+  font-size: .93rem;
+  white-space: nowrap;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  transition: background .2s ease, color .2s ease, transform .12s ease;
+}
+
+.seg-btn:hover { color: var(--ink); }
+.seg-btn:active { transform: scale(.985); }
+.seg-btn[aria-selected="true"] {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+@media (max-width: 600px) {
+  .brand { display: none; }
+  .segmented { flex: 1 1 auto; max-width: none; margin-left: 0; }
+}
+
+/* ---------- page & panels ---------- */
+.page {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  padding: 18px 16px calc(56px + env(safe-area-inset-bottom));
+}
+
+.panel { display: block; }
+.panel-in { animation: panelIn .34s cubic-bezier(.2, .75, .2, 1); }
+
+@keyframes panelIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .panel-in, .modal-card, .modal-scrim, .pick-note.pick-in, .partner-box.reveal-in,
+  .stamp-btn[aria-pressed="true"] .stamp-seal { animation: none !important; }
+  .ohaeng-bar, .mood-bar { transition: none; }
+}
+
+/* ---------- report: cover ---------- */
+.badge-row { text-align: center; }
+
+.sample-badge {
+  display: inline-flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0 auto 14px;
+  padding: 8px 12px;
+  max-width: 100%;
+  font-size: .76rem;
+  line-height: 1.5;
+  color: var(--ink-2);
+  background: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  text-align: left;
+  word-break: keep-all;
+}
+
+.badge-dot {
+  flex: none;
+  width: 7px;
+  height: 7px;
+  margin-top: .42em;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.cover {
+  position: relative;
+  padding: 34px 20px 20px;
+  border: 1px solid var(--line-strong);
+  border-radius: 3px;
+  background: linear-gradient(180deg, var(--sheen), transparent 58%);
+  text-align: center;
+  overflow: hidden;
+}
+
+.cover::before {
+  content: "";
+  position: absolute;
+  inset: 5px;
+  border: 1px solid var(--line);
+  pointer-events: none;
+}
+
+.cover-rule {
+  width: 44px;
+  height: 1px;
+  margin: 0 auto 16px;
+  background: var(--gold);
+  position: relative;
+}
+
+.cover-rule::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 5px;
+  height: 5px;
+  background: var(--gold);
+  transform: translate(-50%, -50%) rotate(45deg);
+}
+
+.cover-title {
+  margin: 0 0 12px;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: clamp(2rem, 8.6vw, 2.75rem);
+  line-height: 1.22;
+  letter-spacing: -.025em;
+}
+
+.cover-title small {
+  display: block;
+  margin-bottom: 10px;
+  font-size: .92rem;
+  font-weight: 500;
+  letter-spacing: .14em;
+  color: var(--ink-2);
+}
+
+.cover-sub {
+  margin: 0;
+  font-size: .84rem;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.cover-pillars {
+  margin: 16px 0 22px;
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  font-weight: 600;
+  letter-spacing: .2em;
+  color: var(--gold-text);
+  white-space: nowrap;
+}
+
+@media (max-width: 350px) {
+  .cover-pillars { font-size: .92rem; letter-spacing: .1em; }
+}
+
+.cover-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 4px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+  font-size: .72rem;
+  letter-spacing: .06em;
+  color: var(--ink-3);
+}
+
+/* ---------- report: chapters ---------- */
+.chapter { margin-top: 44px; }
+
+.chapter-head {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.chapter-head::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 44px;
+  height: 2px;
+  background: var(--accent);
+}
+
+.chapter-num {
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--accent);
+}
+
+.chapter-head h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  word-break: keep-all;
+}
+
+.chapter-hanja {
+  margin-left: auto;
+  font-family: var(--font-serif);
+  font-size: .74rem;
+  letter-spacing: .14em;
+  color: var(--gold-text);
+  white-space: nowrap;
+}
+
+.chapter-lead {
+  margin: 16px 0 0;
+  font-family: var(--font-serif);
+  font-size: .98rem;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+/* pillars */
+.pillars {
+  list-style: none;
+  margin: 22px 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.pillar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 12px 2px 14px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  background: var(--card);
+  text-align: center;
+}
+
+.pillar.day {
+  border-color: var(--gold);
+  background: linear-gradient(180deg, var(--gold-soft), transparent 72%), var(--card);
+  box-shadow: inset 0 0 0 1px var(--gold-soft);
+}
+
+.pillar-label {
+  font-family: var(--font-serif);
+  font-size: .78rem;
+  font-weight: 600;
+  letter-spacing: .1em;
+  color: var(--ink-2);
+  margin-bottom: 10px;
+}
+
+.pillar-self {
+  display: inline-block;
+  margin-left: 3px;
+  padding: 2px 4px;
+  border-radius: 4px;
+  background: var(--seal-bg);
+  color: var(--seal-fg);
+  font-family: var(--font-sans);
+  font-size: .58rem;
+  font-weight: 600;
+  letter-spacing: 0;
+  vertical-align: 2px;
+}
+
+.cell { display: flex; flex-direction: column; align-items: center; gap: 2px; }
+
+.hanja {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 2rem;
+  line-height: 1.15;
+}
+
+.ko { font-size: .72rem; color: var(--ink-2); line-height: 1.3; }
+
+.el-tag {
+  font-family: var(--font-serif);
+  font-size: .68rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.sipsin {
+  font-size: .66rem;
+  color: var(--ink-3);
+  line-height: 1.3;
+  letter-spacing: .02em;
+}
+
+.cell-sep {
+  width: 22px;
+  height: 1px;
+  margin: 8px 0;
+  background: var(--line-strong);
+}
+
+.el-wood { color: var(--el-wood); }
+.el-fire { color: var(--el-fire); }
+.el-earth { color: var(--el-earth); }
+.el-metal { color: var(--el-metal); }
+.el-water { color: var(--el-water); }
+
+.bg-wood { background: var(--el-wood); }
+.bg-fire { background: var(--el-fire); }
+.bg-earth { background: var(--el-earth); }
+.bg-metal { background: var(--el-metal); }
+.bg-water { background: var(--el-water); }
+
+.footnote {
+  margin: 14px 0 0;
+  font-size: .76rem;
+  line-height: 1.7;
+  color: var(--ink-3);
+  word-break: keep-all;
+}
+
+/* ohaeng */
+.ohaeng {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+}
+
+.ohaeng-row {
+  display: grid;
+  grid-template-columns: 56px minmax(0, 1fr) 92px;
+  align-items: center;
+  gap: 10px;
+}
+
+.ohaeng-name {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: .95rem;
+}
+
+.ohaeng-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex: none;
+}
+
+.ohaeng-kr {
+  font-family: var(--font-sans);
+  font-weight: 500;
+  font-size: .72rem;
+  color: var(--ink-3);
+}
+
+.ohaeng-track {
+  height: 10px;
+  border-radius: 99px;
+  background: var(--paper-3);
+  overflow: hidden;
+}
+
+.ohaeng-bar {
+  display: block;
+  height: 100%;
+  width: var(--w, 0%);
+  border-radius: 99px;
+}
+
+.ohaeng-val {
+  text-align: right;
+  font-size: .78rem;
+  color: var(--ink-2);
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+
+.insight {
+  margin: 20px 0 0;
+  padding: 14px 16px;
+  border-left: 2px solid var(--gold);
+  border-radius: 0 10px 10px 0;
+  background: var(--gold-soft);
+}
+
+.insight p {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: .96rem;
+  line-height: 1.85;
+  word-break: keep-all;
+}
+
+/* prose */
+.prose { margin-top: 20px; }
+
+.prose p {
+  margin: 0 0 1.1em;
+  font-family: var(--font-serif);
+  font-size: 1.01rem;
+  line-height: 1.95;
+  letter-spacing: -.005em;
+  word-break: keep-all;
+}
+
+.prose p:last-child { margin-bottom: 0; }
+
+.pullquote {
+  margin: 26px 0;
+  padding: 18px 12px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  text-align: center;
+  font-family: var(--font-serif);
+  font-weight: 600;
+  font-size: 1.14rem;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+.pullquote::before { content: "“ "; color: var(--gold); }
+.pullquote::after { content: " ”"; color: var(--gold); }
+
+.keywords {
+  list-style: none;
+  margin: 22px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.keywords li {
+  padding: 7px 12px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  background: var(--card);
+  font-size: .8rem;
+  color: var(--ink-2);
+  line-height: 1.4;
+}
+
+/* 2027 fortune */
+.year-keys {
+  list-style: none;
+  margin: 18px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.year-keys li {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 6px;
+  padding: 7px 13px;
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  background: var(--gold-soft);
+  font-family: var(--font-serif);
+  font-size: .9rem;
+}
+
+.year-keys b {
+  color: var(--gold-text);
+  font-weight: 700;
+  letter-spacing: .06em;
+}
+
+.fortunes {
+  margin-top: 20px;
+  display: grid;
+  gap: 14px;
+}
+
+.fortune {
+  padding: 18px 16px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+}
+
+.fortune.feature {
+  border-color: var(--gold);
+  background: linear-gradient(180deg, var(--gold-soft), transparent 66%), var(--card);
+}
+
+.fortune-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 10px;
+}
+
+.fortune-mark {
+  flex: none;
+  width: 36px;
+  height: 36px;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid var(--accent);
+  border-radius: 7px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.02rem;
+  line-height: 1;
+}
+
+.fortune h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  font-weight: 700;
+  word-break: keep-all;
+}
+
+.fortune p {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: .96rem;
+  line-height: 1.9;
+  word-break: keep-all;
+}
+
+/* flow */
+.flow-grid {
+  margin-top: 20px;
+  display: grid;
+  gap: 14px;
+}
+
+.flow-col {
+  padding: 18px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+}
+
+.flow-col h3 {
+  margin: 0 0 14px;
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  font-family: var(--font-serif);
+  font-size: 1.06rem;
+  font-weight: 700;
+}
+
+.flow-col h3 small {
+  font-family: var(--font-sans);
+  font-size: .74rem;
+  font-weight: 500;
+  color: var(--ink-3);
+  letter-spacing: .04em;
+}
+
+.flow-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.flow-list li {
+  display: grid;
+  grid-template-columns: 62px minmax(0, 1fr);
+  gap: 12px;
+}
+
+.flow-when {
+  font-family: var(--font-serif);
+  font-size: .8rem;
+  font-weight: 700;
+  color: var(--gold-text);
+  letter-spacing: .02em;
+  white-space: nowrap;
+  padding-top: 2px;
+}
+
+.flow-list b {
+  display: block;
+  font-size: .92rem;
+  font-weight: 600;
+  margin-bottom: 2px;
+}
+
+.flow-list p {
+  margin: 0;
+  font-size: .86rem;
+  line-height: 1.7;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.actions-title {
+  margin: 34px 0 14px;
+  font-family: var(--font-serif);
+  font-size: 1.12rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.actions-title::after {
+  content: "";
+  flex: 1 1 auto;
+  height: 1px;
+  background: var(--line);
+}
+
+.actions {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.actions li {
+  display: grid;
+  grid-template-columns: 26px minmax(0, 1fr);
+  gap: 10px;
+  padding: 14px 16px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+}
+
+.action-num {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.02rem;
+  line-height: 1.5;
+  color: var(--accent);
+}
+
+.actions b {
+  display: block;
+  font-size: .94rem;
+  font-weight: 600;
+  margin-bottom: 2px;
+  word-break: keep-all;
+}
+
+.actions p {
+  margin: 0;
+  font-size: .85rem;
+  line-height: 1.65;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+/* closing */
+.closing {
+  position: relative;
+  margin-top: 52px;
+  padding: 40px 8px 8px;
+  border-top: 1px solid var(--line-strong);
+  text-align: center;
+}
+
+.closing::before {
+  content: "";
+  position: absolute;
+  top: -4px;
+  left: 50%;
+  width: 7px;
+  height: 7px;
+  background: var(--gold);
+  transform: translateX(-50%) rotate(45deg);
+}
+
+.closing-line {
+  margin: 0 auto 26px;
+  max-width: 24ch;
+  font-family: var(--font-brush);
+  font-size: clamp(1.55rem, 6.6vw, 1.95rem);
+  line-height: 1.55;
+  color: var(--ink);
+  word-break: keep-all;
+  font-weight: 400;
+}
+
+.seal {
+  --seal-size: 78px;
+  width: var(--seal-size);
+  height: var(--seal-size);
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-auto-rows: 1fr;
+  place-items: center;
+  padding: calc(var(--seal-size) * .09);
+  background: var(--seal-bg);
+  color: var(--seal-fg);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: calc(var(--seal-size) * .25);
+  line-height: 1;
+  border-radius: calc(var(--seal-size) * .1);
+  box-shadow: inset 0 0 0 1.5px rgba(251, 242, 228, .55);
+  transform: rotate(-4deg);
+  letter-spacing: 0;
+}
+
+.seal.sm { --seal-size: 44px; padding: 4px; }
+.seal.lg { --seal-size: 88px; margin: 0 auto 12px; }
+.seal.center { margin: 0 auto; }
+
+.closing-caption {
+  margin: 14px 0 0;
+  font-size: .76rem;
+  letter-spacing: .04em;
+  color: var(--ink-3);
+}
+
+.prompt-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 46px;
+  margin: 22px 0 0;
+  padding: 0 22px;
+  border: 1px solid var(--ink);
+  border-radius: 999px;
+  color: var(--ink);
+  text-decoration: none;
+  font-weight: 600;
+  font-size: .9rem;
+  background: transparent;
+  transition: background .2s ease, color .2s ease, transform .12s ease;
+}
+
+.prompt-link:hover { background: var(--ink); color: var(--paper); }
+.prompt-link:active { transform: scale(.98); }
+
+.disclaimer {
+  margin: 20px auto 0;
+  max-width: 46ch;
+  font-size: .74rem;
+  line-height: 1.65;
+  color: var(--ink-3);
+  word-break: keep-all;
+}
+
+/* ---------- apply panel ---------- */
+#panel-apply { padding-bottom: calc(92px + env(safe-area-inset-bottom)); }
+
+.apply-head { padding: 8px 0 2px; }
+
+.apply-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  margin: 0 0 14px;
+  padding: 5px 11px;
+  font-size: .73rem;
+  color: var(--ink-2);
+  background: var(--card);
+  border: 1px dashed var(--line-strong);
+  border-radius: 999px;
+}
+
+.apply-title {
+  margin: 0 0 10px;
+  font-family: var(--font-serif);
+  font-size: clamp(1.65rem, 7vw, 2.05rem);
+  font-weight: 700;
+  letter-spacing: -.02em;
+}
+
+.apply-lead {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: .95rem;
+  line-height: 1.85;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.block {
+  min-width: 0;
+  margin: 30px 0 0;
+  padding: 0;
+  border: 0;
+}
+
+.block-legend {
+  margin: 0 0 14px;
+  padding: 0;
+  display: flex;
+  align-items: baseline;
+  gap: 9px;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.08rem;
+  word-break: keep-all;
+}
+
+.legend-num {
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.02rem;
+  color: var(--accent);
+}
+
+/* plans */
+.plans { display: grid; gap: 10px; }
+
+.plan { position: relative; display: block; cursor: pointer; }
+
+.plan input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+.plan-body {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  grid-template-areas:
+    "tags check"
+    "name name"
+    "desc desc"
+    "price price";
+  gap: 6px 10px;
+  padding: 16px;
+  border: 1.5px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  transition: border-color .2s ease, box-shadow .2s ease, background .2s ease, transform .12s ease;
+}
+
+.plan-name {
+  grid-area: name;
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 7px;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.04rem;
+  line-height: 1.4;
+}
+
+.plan-tag {
+  padding: 3px 8px;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  background: var(--gold-soft);
+  color: var(--gold-text);
+  font-family: var(--font-sans);
+  font-size: .66rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  white-space: nowrap;
+}
+
+.plan-desc {
+  grid-area: desc;
+  font-size: .84rem;
+  line-height: 1.6;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.plan-price {
+  grid-area: price;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.32rem;
+  letter-spacing: -.01em;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.3;
+}
+
+.plan-price small {
+  margin-left: 3px;
+  font-family: var(--font-sans);
+  font-size: .78rem;
+  font-weight: 500;
+  color: var(--ink-2);
+}
+
+.plan-check {
+  grid-area: check;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  border: 1.5px solid var(--line-strong);
+  display: grid;
+  place-items: center;
+  color: transparent;
+  transition: background .18s ease, border-color .18s ease, color .18s ease;
+}
+
+.plan-check svg { width: 15px; height: 15px; display: block; }
+
+.plan input:checked + .plan-body {
+  border-color: var(--accent);
+  background: linear-gradient(180deg, var(--accent-soft), transparent 72%), var(--card);
+  box-shadow: 0 8px 20px rgba(40, 28, 12, .07);
+}
+
+.plan input:checked + .plan-body .plan-check {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #fbf2e4;
+}
+
+.plan input:focus-visible + .plan-body {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.plan:active .plan-body { transform: scale(.993); }
+
+/* fields */
+.field { margin-top: 16px; min-width: 0; }
+.field:first-of-type { margin-top: 0; }
+
+.field > label,
+.field-label {
+  display: block;
+  margin-bottom: 7px;
+  font-size: .83rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  color: var(--ink-2);
+}
+
+.optional {
+  margin-left: 4px;
+  font-size: .72rem;
+  font-weight: 500;
+  color: var(--ink-3);
+}
+
+input[type="text"],
+input[type="date"],
+input[type="time"],
+textarea {
+  display: block;
+  width: 100%;
+  min-width: 0;
+  min-height: 48px;
+  padding: 12px 14px;
+  font-size: 1rem;
+  color: var(--ink);
+  background: var(--card);
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  outline: none;
+  transition: border-color .15s ease, box-shadow .15s ease;
+}
+
+input[type="date"],
+input[type="time"] {
+  font-family: var(--font-sans);
+  font-variant-numeric: tabular-nums;
+}
+
+textarea {
+  min-height: 98px;
+  line-height: 1.65;
+  resize: vertical;
+}
+
+input::placeholder,
+textarea::placeholder { color: var(--ink-3); opacity: 1; }
+
+input[type="text"]:focus,
+input[type="date"]:focus,
+input[type="time"]:focus,
+textarea:focus {
+  border-color: var(--ink-2);
+  box-shadow: 0 0 0 3px var(--gold-soft);
+}
+
+input:focus-visible,
+textarea:focus-visible { outline: 2px solid var(--focus); outline-offset: 1px; }
+
+input[aria-invalid="true"],
+textarea[aria-invalid="true"] { border-color: var(--accent); }
+
+input:disabled { opacity: .45; }
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+.field-row .field { margin-top: 0; }
+
+.choice {
+  display: flex;
+  gap: 4px;
+  padding: 4px;
+  background: var(--paper-2);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+}
+
+.choice-opt { position: relative; flex: 1 1 0; display: block; cursor: pointer; }
+
+.choice-opt input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+
+.choice-opt span {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 44px;
+  border-radius: 9px;
+  font-size: .9rem;
+  font-weight: 600;
+  color: var(--ink-2);
+  transition: background .18s ease, color .18s ease, transform .12s ease;
+}
+
+.choice-opt input:checked + span {
+  background: var(--ink);
+  color: var(--paper);
+}
+
+.choice-opt input:focus-visible + span {
+  outline: 2px solid var(--focus);
+  outline-offset: 2px;
+}
+
+.choice-opt:active span { transform: scale(.98); }
+
+.time-row { display: flex; gap: 8px; }
+.time-row input { flex: 1 1 auto; }
+
+.chip-toggle {
+  flex: none;
+  min-height: 48px;
+  padding: 0 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--ink-2);
+  font-size: .9rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background .18s ease, color .18s ease, border-color .18s ease, transform .12s ease;
+}
+
+.chip-toggle[aria-pressed="true"] {
+  background: var(--seal-bg);
+  border-color: var(--seal-bg);
+  color: var(--seal-fg);
+}
+
+.chip-toggle:active { transform: scale(.985); }
+
+.field-hint {
+  margin: 7px 0 0;
+  font-size: .76rem;
+  line-height: 1.55;
+  color: var(--ink-3);
+  word-break: keep-all;
+}
+
+.field-error {
+  margin: 6px 0 0;
+  font-size: .8rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--accent);
+}
+
+.form-privacy {
+  margin: 18px 0 0;
+  font-size: .74rem;
+  line-height: 1.6;
+  color: var(--ink-3);
+  word-break: keep-all;
+}
+
+/* pay box */
+.pay-box {
+  padding: 18px 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 14px;
+  background: linear-gradient(180deg, var(--gold-soft), transparent 70%), var(--card);
+}
+
+.pay-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  padding-bottom: 14px;
+  border-bottom: 1px dashed var(--line-strong);
+}
+
+.pay-plan {
+  margin: 0 0 4px;
+  font-size: .83rem;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.pay-amount {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1.1;
+  letter-spacing: -.02em;
+  font-variant-numeric: tabular-nums;
+}
+
+.pay-amount small {
+  margin-left: 4px;
+  font-family: var(--font-sans);
+  font-size: .92rem;
+  font-weight: 500;
+  color: var(--ink-2);
+}
+
+.pay-dl {
+  margin: 14px 0 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.pay-dl > div {
+  display: grid;
+  grid-template-columns: 74px minmax(0, 1fr);
+  gap: 10px;
+  align-items: baseline;
+}
+
+.pay-dl dt {
+  font-size: .78rem;
+  color: var(--ink-3);
+  font-weight: 500;
+}
+
+.pay-dl dd {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: .94rem;
+  font-weight: 600;
+  word-break: break-word;
+}
+
+.pay-dl > .pay-account-row { align-items: center; }
+
+.pay-account-dd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 10px;
+}
+
+.pay-account-text {
+  font-variant-numeric: tabular-nums;
+  letter-spacing: .01em;
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.btn-copy-account {
+  flex: none;
+  min-height: 44px;
+  padding: 0 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: var(--card);
+  color: var(--ink);
+  font-family: var(--font-sans);
+  font-size: .84rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background .18s ease, color .18s ease, border-color .18s ease, transform .12s ease;
+}
+
+.btn-copy-account:hover { border-color: var(--ink-2); }
+.btn-copy-account:active { transform: scale(.985); }
+
+.btn-copy-account.copied {
+  background: var(--ink);
+  border-color: var(--ink);
+  color: var(--paper);
+}
+
+.pay-copy-status {
+  margin: 8px 0 0;
+  min-height: 1.4em;
+  font-size: .82rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.pay-copy-status.ok { color: var(--accent); }
+
+.pay-note {
+  margin: 14px 0 0;
+  font-size: .75rem;
+  line-height: 1.65;
+  color: var(--ink-3);
+  word-break: keep-all;
+}
+
+/* sticky bottom bar (apply) */
+.apply-bar {
+  position: fixed;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 35;
+  padding: 10px 16px calc(10px + env(safe-area-inset-bottom));
+  background: var(--paper-90);
+  -webkit-backdrop-filter: blur(10px);
+  backdrop-filter: blur(10px);
+  border-top: 1px solid var(--line-strong);
+}
+
+.apply-bar-inner {
+  max-width: var(--maxw);
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.apply-sum {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  line-height: 1.25;
+}
+
+.apply-sum-label {
+  font-size: .71rem;
+  letter-spacing: .04em;
+  color: var(--ink-3);
+}
+
+.apply-sum-price {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-weight: 700;
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
+
+.btn-primary {
+  margin-left: auto;
+  min-height: 50px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 12px;
+  background: var(--btn-bg);
+  color: var(--btn-fg);
+  font-size: .96rem;
+  font-weight: 700;
+  letter-spacing: .01em;
+  white-space: nowrap;
+  box-shadow: 0 6px 16px rgba(163, 56, 44, .26);
+  transition: background .18s ease, transform .12s ease, box-shadow .18s ease;
+}
+
+.btn-primary:hover { background: var(--btn-bg-hover); }
+.btn-primary:active { transform: translateY(1px) scale(.985); }
+
+.btn-primary.copied { background: var(--ok-bg); color: var(--ok-fg); box-shadow: 0 6px 16px rgba(47, 106, 69, .26); }
+
+.btn-ghost {
+  min-height: 50px;
+  padding: 0 18px;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: transparent;
+  color: var(--ink-2);
+  font-size: .92rem;
+  font-weight: 600;
+  white-space: nowrap;
+  transition: background .18s ease, transform .12s ease;
+}
+
+.btn-ghost:active { transform: scale(.985); }
+
+/* ---------- modal ---------- */
+.modal-layer {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.modal-scrim {
+  position: absolute;
+  inset: 0;
+  background: var(--scrim);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+  animation: fadeIn .2s ease;
+}
+
+.modal-card {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 560px;
+  max-height: min(90dvh, 90vh);
+  max-height: min(90vh, 90dvh);
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  padding: 20px 18px calc(20px + env(safe-area-inset-bottom));
+  background-color: var(--paper);
+  background-image: linear-gradient(180deg, var(--gold-soft), transparent 24%);
+  border: 1px solid var(--line-strong);
+  border-bottom: 0;
+  border-radius: 22px 22px 0 0;
+  box-shadow: var(--shadow);
+  animation: sheetUp .3s cubic-bezier(.2, .75, .2, 1);
+}
+
+@keyframes sheetUp {
+  from { transform: translateY(26px); opacity: 0; }
+  to { transform: none; opacity: 1; }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@media (min-width: 640px) {
+  .modal-layer { align-items: center; padding: 20px; }
+  .modal-card {
+    border-radius: 20px;
+    border-bottom: 1px solid var(--line-strong);
+    padding-bottom: 22px;
+  }
+}
+
+.modal-head {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.modal-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.28rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+  line-height: 1.35;
+  word-break: keep-all;
+}
+
+.modal-sub {
+  margin: 0 0 14px;
+  font-size: .85rem;
+  line-height: 1.65;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.modal-summary {
+  margin: 0 0 14px;
+  padding: 2px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--card);
+}
+
+.modal-summary > div {
+  display: grid;
+  grid-template-columns: 68px minmax(0, 1fr);
+  gap: 10px;
+  padding: 9px 0;
+  border-top: 1px dashed var(--line);
+}
+
+.modal-summary > div:first-child { border-top: 0; }
+
+.modal-summary dt {
+  font-size: .77rem;
+  color: var(--ink-3);
+  font-weight: 500;
+  padding-top: 1px;
+}
+
+.modal-summary dd {
+  margin: 0;
+  font-size: .87rem;
+  font-weight: 600;
+  line-height: 1.5;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+}
+
+.copy-label {
+  margin: 0 0 6px;
+  font-size: .8rem;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.copy-text {
+  margin: 0;
+  padding: 14px;
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper-2);
+  font-family: var(--font-sans);
+  font-size: .83rem;
+  line-height: 1.7;
+  color: var(--ink);
+  white-space: pre-wrap;
+  word-break: break-word;
+  overflow-wrap: anywhere;
+  -webkit-user-select: text;
+  user-select: text;
+}
+
+.modal-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.modal-actions .btn-primary {
+  flex: 1 1 auto;
+  margin-left: 0;
+}
+
+.copy-status {
+  margin: 10px 0 0;
+  min-height: 1.4em;
+  font-size: .82rem;
+  font-weight: 600;
+  line-height: 1.5;
+  text-align: center;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.copy-status.ok { color: var(--accent); }
+
+/* ---------- open chat link (확인 모달 · 신청 화면) ---------- */
+.modal-chat {
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px dashed var(--line);
+}
+
+.chat-hint {
+  margin: 8px 0 0;
+  font-size: .78rem;
+  line-height: 1.55;
+  text-align: center;
+  color: var(--ink-3);
+  word-break: keep-all;
+}
+
+.btn-openchat {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 50px;
+  padding: 10px 18px;
+  border: 1px solid var(--ink);
+  border-radius: 12px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: .95rem;
+  font-weight: 700;
+  letter-spacing: .01em;
+  line-height: 1.35;
+  text-align: center;
+  text-decoration: none;
+  word-break: keep-all;
+  transition: background .18s ease, border-color .18s ease, transform .12s ease;
+}
+
+.btn-openchat:hover {
+  background: var(--ink-2);
+  border-color: var(--ink-2);
+}
+
+.btn-openchat:active { transform: scale(.985); }
+
+.contact-box {
+  margin-top: 16px;
+  padding: 16px 14px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+  text-align: center;
+}
+
+.contact-lead {
+  margin: 0 0 12px;
+  font-size: .8rem;
+  line-height: 1.6;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.contact-title {
+  margin: 0 0 6px;
+  font-family: var(--font-serif);
+  font-size: .98rem;
+  font-weight: 700;
+  color: var(--ink);
+  word-break: keep-all;
+}
+
+/* ---------- 신청 순서 1·2단계 안내 배너 (금빛 한지) ---------- */
+.flow-guide {
+  margin: 0 0 14px;
+  padding: 13px 14px 12px;
+  border: 1.5px solid var(--gold);
+  border-radius: 14px;
+  background:
+    linear-gradient(180deg, rgba(255, 251, 238, .78), rgba(255, 251, 238, .30)),
+    var(--gold-soft);
+  box-shadow: 0 4px 14px rgba(184, 147, 74, .16);
+  text-align: left;
+}
+
+@media (prefers-color-scheme: dark) {
+  .flow-guide {
+    background: linear-gradient(180deg, rgba(201, 165, 90, .10), rgba(201, 165, 90, .02)), var(--card);
+    box-shadow: 0 4px 14px rgba(0, 0, 0, .35);
+  }
+}
+
+.flow-guide-title {
+  margin: 0 0 9px;
+  font-family: var(--font-serif);
+  font-size: .84rem;
+  font-weight: 700;
+  letter-spacing: .04em;
+  color: var(--gold-text);
+}
+
+.flow-step {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  margin: 0;
+  font-size: .96rem;
+  font-weight: 700;
+  line-height: 1.5;
+  color: var(--ink);
+  word-break: keep-all;
+}
+
+.flow-num {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  margin-top: 0;
+  border-radius: 50%;
+  background: var(--gold-text);
+  color: var(--paper);
+  font-size: .84rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.flow-em {
+  color: var(--accent);
+  font-weight: 800;
+}
+
+.flow-guide u {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 3px;
+}
+
+.flow-arrow {
+  margin: 2px 0 2px 9px;
+  font-size: .72rem;
+  line-height: 1.3;
+  color: var(--gold-text);
+}
+
+.flow-guide.step1-done {
+  border-color: var(--el-wood);
+}
+
+.flow-guide.step1-done .flow-step.one .flow-num {
+  background: var(--el-wood);
+}
+
+/* 상담 전용 오픈채팅 버튼 — 신청 문구 전송 버튼과 구분 */
+.btn-openchat.consult {
+  min-height: 46px;
+  background: transparent;
+  border: 1px solid var(--line-strong);
+  color: var(--ink);
+  font-size: .88rem;
+  font-weight: 700;
+}
+
+.btn-openchat.consult:hover {
+  background: var(--gold-soft);
+  border-color: var(--ink-2);
+}
+
+/* ---------- 토스트 알림 ---------- */
+.toast {
+  position: fixed;
+  top: calc(10px + env(safe-area-inset-top));
+  left: 50%;
+  z-index: 130;
+  max-width: min(92vw, 460px);
+  padding: 12px 18px;
+  border-radius: 14px;
+  background: var(--ink);
+  color: var(--paper);
+  font-size: .9rem;
+  font-weight: 700;
+  line-height: 1.45;
+  text-align: center;
+  word-break: keep-all;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, .28);
+  opacity: 0;
+  visibility: hidden;
+  pointer-events: none;
+  transform: translate(-50%, -10px);
+  transition: opacity .2s ease, transform .2s ease, visibility .2s;
+}
+
+.toast.show {
+  opacity: 1;
+  visibility: visible;
+  transform: translate(-50%, 0);
+}
+
+.toast.ok {
+  background: var(--ok-bg);
+  color: var(--ok-fg);
+}
+
+/* ---------- home (tab 1) ---------- */
+.home-top {
+  display: grid;
+  gap: 16px;
+  min-width: 0;
+}
+
+.energy-card,
+.month-card {
+  min-width: 0;
+  padding: 18px 16px 16px;
+  border: 1px solid var(--line-strong);
+  border-radius: 14px;
+  background: linear-gradient(180deg, var(--sheen), transparent 58%), var(--card);
+}
+
+.energy-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 14px;
+}
+
+.energy-date {
+  margin: 0 0 4px;
+  font-size: .78rem;
+  letter-spacing: .02em;
+  color: var(--ink-3);
+}
+
+.energy-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -.015em;
+  line-height: 1.25;
+}
+
+.energy-desc {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 10px;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  background: var(--gold-soft);
+  color: var(--gold-text);
+  font-family: var(--font-serif);
+  font-size: .82rem;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.energy-score {
+  --p: 0;
+  position: relative;
+  flex: none;
+  width: 86px;
+  height: 86px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: conic-gradient(var(--accent) calc(var(--p) * 1%), var(--paper-3) 0);
+}
+
+.energy-score::before {
+  content: "";
+  position: absolute;
+  inset: 6px;
+  border-radius: 50%;
+  background: var(--paper);
+}
+
+.energy-score-in {
+  position: relative;
+  display: flex;
+  align-items: baseline;
+  gap: 1px;
+  font-family: var(--font-serif);
+  line-height: 1;
+}
+
+.energy-score-in strong {
+  font-size: 1.85rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.energy-score-in small {
+  font-family: var(--font-sans);
+  font-size: .68rem;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.moods {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.mood-top {
+  display: grid;
+  grid-template-columns: 46px minmax(0, 1fr) 30px;
+  align-items: center;
+  gap: 8px;
+}
+
+.mood-name {
+  font-family: var(--font-serif);
+  font-size: .92rem;
+  font-weight: 700;
+}
+
+.mood-track {
+  height: 8px;
+  border-radius: 99px;
+  background: var(--paper-3);
+  overflow: hidden;
+}
+
+.mood-bar {
+  display: block;
+  height: 100%;
+  width: var(--w, 0%);
+  border-radius: 99px;
+  background: linear-gradient(90deg, var(--gold), var(--accent));
+  transition: width .5s cubic-bezier(.2, .75, .2, 1);
+}
+
+.mood-val {
+  text-align: right;
+  font-family: var(--font-serif);
+  font-size: .88rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-2);
+}
+
+.mood-text {
+  margin: 4px 0 0 54px;
+  font-size: .82rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.luck {
+  list-style: none;
+  margin: 16px 0 0;
+  padding: 0;
+  border-top: 1px dashed var(--line-strong);
+}
+
+.luck li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 9px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.luck-label {
+  flex: none;
+  font-size: .78rem;
+  color: var(--ink-3);
+}
+
+.luck-val {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-family: var(--font-serif);
+  font-size: .92rem;
+  font-weight: 700;
+  text-align: right;
+  word-break: keep-all;
+}
+
+.luck-val small {
+  font-family: var(--font-sans);
+  font-size: .72rem;
+  font-weight: 500;
+  color: var(--ink-3);
+}
+
+.luck-dot {
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  border: 1px solid var(--line-strong);
+}
+
+.energy-advice {
+  margin: 14px 0 0;
+  padding: 12px 14px;
+  border-left: 2px solid var(--accent);
+  border-radius: 0 10px 10px 0;
+  background: var(--accent-soft);
+}
+
+.energy-advice-label {
+  display: block;
+  margin-bottom: 3px;
+  font-size: .72rem;
+  font-weight: 600;
+  letter-spacing: .04em;
+  color: var(--accent);
+}
+
+.energy-advice-text {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: .95rem;
+  line-height: 1.75;
+  word-break: keep-all;
+}
+
+.energy-note {
+  margin: 10px 0 0;
+  font-size: .72rem;
+  line-height: 1.6;
+  color: var(--ink-3);
+  word-break: keep-all;
+}
+
+.month-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.month-eyebrow {
+  margin: 0 0 3px;
+  font-size: .74rem;
+  letter-spacing: .02em;
+  color: var(--ink-3);
+}
+
+.month-title {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.22rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+
+.month-free {
+  flex: none;
+  padding: 4px 10px;
+  border: 1px solid var(--gold);
+  border-radius: 999px;
+  background: var(--gold-soft);
+  color: var(--gold-text);
+  font-size: .72rem;
+  font-weight: 600;
+}
+
+.month-summary {
+  margin: 12px 0 0;
+  font-family: var(--font-serif);
+  font-size: .98rem;
+  line-height: 1.85;
+  word-break: keep-all;
+}
+
+.month-lock {
+  margin-top: 14px;
+  padding: 12px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 12px;
+  background: var(--paper-2);
+}
+
+.month-lock-head {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 10px;
+  font-size: .76rem;
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.month-lock-head svg {
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
+
+.month-grid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: 6px;
+}
+
+.month-grid li {
+  padding: 7px 2px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: var(--card);
+  text-align: center;
+  line-height: 1.35;
+}
+
+.month-grid b {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: .74rem;
+  font-weight: 700;
+  color: var(--ink-2);
+}
+
+.month-grid span {
+  display: block;
+  font-size: .72rem;
+  color: var(--ink);
+}
+
+.month-lock-note {
+  margin: 10px 0 0;
+  font-size: .74rem;
+  line-height: 1.6;
+  color: var(--ink-3);
+  word-break: keep-all;
+}
+
+.month-cta {
+  display: block;
+  width: 100%;
+  margin: 14px 0 0;
+  min-height: 50px;
+  padding: 10px 14px;
+  white-space: normal;
+  line-height: 1.4;
+  font-size: .93rem;
+}
+
+.offers { margin-top: 34px; }
+
+.section-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.section-head h2 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.24rem;
+  font-weight: 700;
+  letter-spacing: -.01em;
+}
+
+.section-head p {
+  margin: 0;
+  font-size: .76rem;
+  color: var(--ink-3);
+  white-space: nowrap;
+}
+
+.offer-grid {
+  margin-top: 14px;
+  display: grid;
+  gap: 10px;
+}
+
+.offer {
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  min-height: 72px;
+  padding: 14px;
+  border: 1px solid var(--line-strong);
+  border-radius: 14px;
+  background: var(--card);
+  color: var(--ink);
+  text-align: left;
+  transition: border-color .18s ease, background .18s ease, transform .12s ease;
+}
+
+.offer:hover {
+  border-color: var(--gold);
+  background: linear-gradient(180deg, var(--gold-soft), transparent 70%), var(--card);
+}
+
+.offer:active { transform: scale(.99); }
+
+.offer-mark {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border: 1.5px solid var(--accent);
+  border-radius: 10px;
+  background: var(--accent-soft);
+  color: var(--accent);
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  font-weight: 700;
+  line-height: 1;
+}
+
+.offer-body { display: block; min-width: 0; }
+
+.offer-title {
+  display: block;
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  font-weight: 700;
+  line-height: 1.4;
+  word-break: keep-all;
+}
+
+.offer-desc {
+  display: block;
+  margin-top: 2px;
+  font-size: .8rem;
+  line-height: 1.55;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.offer-price {
+  display: inline-block;
+  margin-top: 6px;
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.offer-price small {
+  margin-left: 1px;
+  font-family: var(--font-sans);
+  font-size: .74rem;
+  font-weight: 500;
+  color: var(--ink-2);
+}
+
+.offer-go {
+  flex: none;
+  font-size: .78rem;
+  font-weight: 600;
+  color: var(--accent);
+  white-space: nowrap;
+}
+
+.report-link {
+  display: block;
+  width: 100%;
+  margin-top: 12px;
+  min-height: 48px;
+  background: transparent;
+}
+
+/* ---------- report: loyalty (재구매 · 단골 혜택) ---------- */
+.loyalty { margin-top: 52px; }
+
+.loyalty-lead {
+  margin: 14px 0 0;
+  font-size: .86rem;
+  line-height: 1.7;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.stamp-card {
+  margin-top: 16px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+}
+
+.stamp-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.stamp-head h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.06rem;
+  font-weight: 700;
+}
+
+.stamp-count {
+  padding: 3px 10px;
+  border: 1px solid var(--line-strong);
+  border-radius: 999px;
+  font-size: .76rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink-2);
+}
+
+.stamp-grid {
+  margin-top: 14px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.stamp-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 8px 4px 10px;
+  border: 0;
+  border-radius: 12px;
+  background: transparent;
+  color: var(--ink);
+  transition: background .18s ease, transform .12s ease;
+}
+
+.stamp-btn:hover { background: var(--gold-soft); }
+.stamp-btn:active { transform: scale(.985); }
+
+.stamp-seal {
+  width: 62px;
+  height: 62px;
+  display: grid;
+  place-items: center;
+  border: 1.5px dashed var(--line-strong);
+  border-radius: 14px;
+  background: var(--paper-2);
+  color: var(--ink-3);
+  font-family: var(--font-serif);
+  font-weight: 700;
+  font-size: 1.5rem;
+  line-height: 1;
+  transition: background .2s ease, border-color .2s ease, color .2s ease;
+}
+
+.stamp-btn[aria-pressed="true"] .stamp-seal {
+  background: var(--seal-bg);
+  border: 1.5px solid var(--seal-bg);
+  color: var(--seal-fg);
+  box-shadow: inset 0 0 0 1.5px rgba(251, 242, 228, .55), 0 4px 10px rgba(163, 56, 44, .22);
+  transform: rotate(-4deg);
+  animation: stampIn .28s cubic-bezier(.2, .9, .3, 1.2);
+}
+
+@keyframes stampIn {
+  0% { transform: scale(1.28) rotate(-10deg); opacity: .55; }
+  100% { transform: scale(1) rotate(-4deg); opacity: 1; }
+}
+
+.stamp-name {
+  display: block;
+  font-size: .78rem;
+  line-height: 1.4;
+  color: var(--ink-2);
+  text-align: center;
+  word-break: keep-all;
+}
+
+.stamp-btn[aria-pressed="true"] .stamp-name {
+  color: var(--ink);
+  font-weight: 600;
+}
+
+.stamp-flow {
+  margin: 12px 0 0;
+  padding-top: 10px;
+  border-top: 1px dashed var(--line);
+  font-size: .76rem;
+  line-height: 1.65;
+  color: var(--ink-2);
+  text-align: center;
+  word-break: keep-all;
+}
+
+.stamp-status {
+  margin: 8px 0 0;
+  min-height: 1.5em;
+  font-size: .78rem;
+  line-height: 1.55;
+  color: var(--ink-3);
+  text-align: center;
+  word-break: keep-all;
+}
+
+.coupon-ticket {
+  margin-top: 14px;
+  padding: 16px;
+  border: 1.5px dashed var(--gold);
+  border-radius: 14px;
+  background: linear-gradient(180deg, var(--gold-soft), transparent 72%), var(--card);
+}
+
+.coupon-info { min-width: 0; }
+
+.coupon-label {
+  display: block;
+  font-size: .76rem;
+  font-weight: 600;
+  letter-spacing: .02em;
+  color: var(--ink-2);
+}
+
+.coupon-code {
+  display: inline-block;
+  margin-top: 4px;
+  font-family: "JetBrains Mono", ui-monospace, "SFMono-Regular", Menlo, monospace;
+  font-size: 1.7rem;
+  font-weight: 700;
+  letter-spacing: .08em;
+  line-height: 1.25;
+  color: var(--ink);
+}
+
+.coupon-desc {
+  display: block;
+  margin-top: 4px;
+  font-size: .8rem;
+  line-height: 1.6;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.coupon-actions {
+  margin-top: 12px;
+  display: flex;
+  gap: 8px;
+}
+
+.coupon-actions .coupon-copy { flex: none; min-height: 48px; padding: 0 16px; }
+
+.coupon-actions .coupon-use {
+  flex: 1 1 auto;
+  min-width: 0;
+  margin-left: 0;
+  min-height: 48px;
+  padding: 8px 12px;
+  white-space: normal;
+  line-height: 1.35;
+  font-size: .9rem;
+}
+
+.coupon-copy-status { margin: 8px 0 0; text-align: left; }
+
+.season-box {
+  margin-top: 14px;
+  padding: 16px;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  background: var(--card);
+}
+
+.season-box h3 {
+  margin: 0;
+  font-family: var(--font-serif);
+  font-size: 1.04rem;
+  font-weight: 700;
+}
+
+.season-box p {
+  margin: 8px 0 14px;
+  font-size: .84rem;
+  line-height: 1.7;
+  color: var(--ink-2);
+  word-break: keep-all;
+}
+
+.season-box .btn-primary {
+  display: block;
+  width: 100%;
+  margin-left: 0;
+  min-height: 50px;
+  padding: 10px 14px;
+  white-space: normal;
+  line-height: 1.35;
+  font-size: .92rem;
+}
+
+/* ---------- apply: pick note · coupon · partner ---------- */
+.pick-note {
+  margin: 12px 0 0;
+  padding: 10px 12px;
+  border: 1px solid var(--gold);
+  border-radius: 10px;
+  background: var(--gold-soft);
+  color: var(--ink);
+  font-size: .82rem;
+  font-weight: 600;
+  line-height: 1.55;
+  word-break: keep-all;
+}
+
+.pick-note.pick-in { animation: panelIn .3s cubic-bezier(.2, .75, .2, 1); }
+
+.plan-tags {
+  grid-area: tags;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+}
+
+.plan-tag.hot {
+  border-color: var(--accent);
+  background: var(--accent-soft);
+  color: var(--accent);
+}
+
+.plan-rec {
+  font-size: .72rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--ink-2);
+}
+
+.coupon-box {
+  margin-top: 14px;
+  padding: 14px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 12px;
+  background: var(--paper-2);
+}
+
+.coupon-row {
+  display: flex;
+  gap: 8px;
+}
+
+.coupon-row input {
+  flex: 1 1 auto;
+  min-width: 0;
+  text-transform: uppercase;
+  letter-spacing: .04em;
+}
+
+.coupon-apply {
+  flex: none;
+  min-height: 48px;
+  padding: 0 16px;
+}
+
+.coupon-apply.applied {
+  background: var(--seal-bg);
+  border-color: var(--seal-bg);
+  color: var(--seal-fg);
+}
+
+.coupon-status {
+  margin: 8px 0 0;
+  min-height: 1.4em;
+  font-size: .78rem;
+  line-height: 1.55;
+  color: var(--ink-3);
+  word-break: keep-all;
+}
+
+.coupon-status.ok,
+.coupon-status.err {
+  color: var(--accent);
+  font-weight: 600;
+}
+
+.partner-box {
+  margin-top: 18px;
+  padding: 14px;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  background: linear-gradient(180deg, var(--gold-soft), transparent 72%), var(--card);
+}
+
+.partner-box.reveal-in { animation: panelIn .3s cubic-bezier(.2, .75, .2, 1); }
+
+.partner-title {
+  margin: 0 0 12px;
+  font-family: var(--font-serif);
+  font-size: .98rem;
+  font-weight: 700;
+}
+
+.partner-title .optional {
+  font-family: var(--font-sans);
+  font-size: .72rem;
+  font-weight: 500;
+  color: var(--ink-3);
+}
+
+.pay-dl dd.discount { color: var(--accent); }
+
+/* ---------- wide layout (<html data-wide>) ---------- */
+@media (min-width: 760px) {
+  :root { --maxw: 860px; }
+
+  .topbar-inner { padding: 10px 28px; }
+  .page { padding: 28px 28px calc(72px + env(safe-area-inset-bottom)); }
+  .apply-bar { padding-left: 28px; padding-right: 28px; }
+
+  .cover { padding: 50px 40px 30px; }
+  .cover-title { font-size: 3.05rem; }
+  .cover-pillars { font-size: 1.15rem; }
+
+  .chapter { margin-top: 52px; }
+
+  .fortune-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .fortune-grid .fortune.feature { grid-column: 1 / -1; }
+
+  .fortunes.wide { grid-template-columns: 1fr 1fr; }
+  .fortunes.wide .fortune.feature { grid-column: 1 / -1; }
+
+  .flow-grid { grid-template-columns: 1fr 1fr; }
+
+  .home-top { grid-template-columns: 1.06fr .94fr; align-items: stretch; }
+  .offer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+
+  .plans { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .plan-body { grid-template-areas: "tags check" "name name" "desc desc" "price price"; }
+}
+</style>
+</head>
+<body data-tab="home">
+
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand" aria-hidden="true">
+      <span class="brand-seal">四柱</span>
+      <span class="brand-name">월하사주</span>
+    </div>
+    <div class="segmented" role="tablist" aria-label="화면 선택">
+      <button class="seg-btn" type="button" role="tab" id="tab-home" aria-controls="panel-home" aria-selected="true" data-tab="home">홈</button>
+      <button class="seg-btn" type="button" role="tab" id="tab-report" aria-controls="panel-report" aria-selected="false" tabindex="-1" data-tab="report">리포트</button>
+      <button class="seg-btn" type="button" role="tab" id="tab-apply" aria-controls="panel-apply" aria-selected="false" tabindex="-1" data-tab="apply">신청</button>
+    </div>
+  </div>
+</header>
+
+<main class="page">
+
+  <!-- ================= TAB 1: 홈 (오늘의 기운 · 재방문 훅) ================= -->
+  <section id="panel-home" class="panel" role="tabpanel" aria-labelledby="tab-home" tabindex="0">
+
+    <div class="badge-row">
+      <p class="sample-badge"><span class="badge-dot" aria-hidden="true"></span><span>예시 리포트 · 예시 인물 (김지민 · 1992.07.18 양력 · 사시)</span></p>
+    </div>
+
+    <div class="home-top">
+
+      <!-- 오늘의 기운 -->
+      <section class="energy-card" aria-labelledby="energy-title">
+        <header class="energy-head">
+          <div>
+            <p class="energy-date" id="today-date">2026년 12월 22일 화요일</p>
+            <h1 class="energy-title" id="energy-title">오늘의 기운</h1>
+            <span class="energy-desc" id="energy-desc">기운이 열리는 날</span>
+          </div>
+          <div class="energy-score" id="energy-score" style="--p: 82" role="img" aria-label="오늘의 기운 지수 82점">
+            <span class="energy-score-in"><strong id="energy-num">82</strong><small>점</small></span>
+          </div>
+        </header>
+
+        <ul class="moods" aria-label="오늘의 재물·관계·컨디션">
+          <li>
+            <div class="mood-top">
+              <span class="mood-name">재물</span>
+              <span class="mood-track"><span class="mood-bar" id="mood-money-bar" style="--w: 80%"></span></span>
+              <span class="mood-val" id="mood-money-val">80</span>
+            </div>
+            <p class="mood-text" id="mood-money-text">작은 결실이 보이는 날이에요.</p>
+          </li>
+          <li>
+            <div class="mood-top">
+              <span class="mood-name">관계</span>
+              <span class="mood-track"><span class="mood-bar" id="mood-people-bar" style="--w: 80%"></span></span>
+              <span class="mood-val" id="mood-people-val">80</span>
+            </div>
+            <p class="mood-text" id="mood-people-text">익숙한 사람과의 대화가 힘이 되어 주는 날이에요.</p>
+          </li>
+          <li>
+            <div class="mood-top">
+              <span class="mood-name">컨디션</span>
+              <span class="mood-track"><span class="mood-bar" id="mood-body-bar" style="--w: 80%"></span></span>
+              <span class="mood-val" id="mood-body-val">80</span>
+            </div>
+            <p class="mood-text" id="mood-body-text">평소 페이스 유지 — 물을 자주 한 모금씩 챙기세요.</p>
+          </li>
+        </ul>
+
+        <ul class="luck" aria-label="오늘의 행운">
+          <li>
+            <span class="luck-label">행운 색</span>
+            <span class="luck-val"><i class="luck-dot" id="luck-color-dot" style="background: #2a4f7c"></i><span id="luck-color-text">쪽빛 남색</span></span>
+          </li>
+          <li>
+            <span class="luck-label">행운 숫자</span>
+            <span class="luck-val" id="luck-num">7</span>
+          </li>
+          <li>
+            <span class="luck-label">행운 시간대</span>
+            <span class="luck-val"><span id="luck-time">오후 3~5시</span> <small id="luck-time-sub">신시</small></span>
+          </li>
+        </ul>
+
+        <div class="energy-advice">
+          <span class="energy-advice-label">오늘의 한 줄 조언</span>
+          <p class="energy-advice-text" id="energy-advice">아침에 물 한 잔을 마시고, 오늘 할 일은 세 가지로만 줄여 보세요.</p>
+        </div>
+        <p class="energy-note">매일 자정에 새로 바뀌는 오늘의 기운이에요. 오늘 하루의 흐름을 가볍게 확인해 보세요.</p>
+      </section>
+
+      <!-- 이번 달 흐름 미리보기 -->
+      <section class="month-card" aria-labelledby="month-title">
+        <header class="month-head">
+          <div>
+            <p class="month-eyebrow">이번 달 흐름 미리보기</p>
+            <h2 class="month-title" id="month-title">12월의 흐름</h2>
+          </div>
+          <span class="month-free">무료</span>
+        </header>
+        <p class="month-summary" id="month-summary">마무리의 달 — 저축과 정리, 그리고 다음 해의 씨앗을 심으세요.</p>
+
+        <div class="month-lock">
+          <p class="month-lock-head">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+            <span>2027년 12개월 상세 흐름 · 잠금</span>
+          </p>
+          <ol class="month-grid" aria-label="2027년 월별 키워드 미리보기">
+            <li><b>1월</b><span>정비</span></li>
+            <li><b>2월</b><span>준비</span></li>
+            <li><b>3월</b><span>시작</span></li>
+            <li><b>4월</b><span>제안</span></li>
+            <li><b>5월</b><span>과로</span></li>
+            <li><b>6월</b><span>조율</span></li>
+            <li><b>7월</b><span>결실</span></li>
+            <li><b>8월</b><span>수확</span></li>
+            <li><b>9월</b><span>점검</span></li>
+            <li><b>10월</b><span>정리</span></li>
+            <li><b>11월</b><span>회복</span></li>
+            <li><b>12월</b><span>마무리</span></li>
+          </ol>
+          <p class="month-lock-note">12개월 상세 풀이는 [인기] 종합 사주 + 12개월 상세에 포함되어 있어요.</p>
+        </div>
+
+        <button type="button" class="btn-primary month-cta" data-goto-plan="full">2027년 12개월 상세 흐름 보기 →</button>
+      </section>
+
+    </div>
+
+    <!-- 추천 추가 풀이 -->
+    <section class="offers" aria-labelledby="offers-title">
+      <header class="section-head">
+        <h2 id="offers-title">추천 추가 풀이</h2>
+        <p>다음에 이어 보기 좋은 두 가지</p>
+      </header>
+
+      <div class="offer-grid">
+        <button type="button" class="offer" data-goto-plan="match">
+          <span class="offer-mark" aria-hidden="true">緣</span>
+          <span class="offer-body">
+            <span class="offer-title">연인·부부·동업자 궁합</span>
+            <span class="offer-desc">두 사람의 사주로 보는 인연의 결</span>
+            <span class="offer-price">25,000<small>원</small></span>
+          </span>
+          <span class="offer-go" aria-hidden="true">신청 →</span>
+        </button>
+
+        <button type="button" class="offer" data-goto-plan="deep">
+          <span class="offer-mark" aria-hidden="true">擇</span>
+          <span class="offer-body">
+            <span class="offer-title">이직·사업·계약 택일</span>
+            <span class="offer-desc">중요한 날을 사주에 맞춰 고르는 택일</span>
+            <span class="offer-price">45,000<small>원</small></span>
+          </span>
+          <span class="offer-go" aria-hidden="true">신청 →</span>
+        </button>
+      </div>
+
+      <button type="button" class="btn-ghost report-link" data-goto="report">김지민 님의 예시 리포트 전체 보기</button>
+    </section>
+  </section>
+
+  <!-- ================= TAB 2: 예시 리포트 ================= -->
+  <section id="panel-report" class="panel" role="tabpanel" aria-labelledby="tab-report" tabindex="0" hidden>
+
+    <div class="badge-row">
+      <p class="sample-badge"><span class="badge-dot" aria-hidden="true"></span><span>예시 리포트 · 예시 인물 (김지민 · 1992년 7월 18일 양력 · 사시)</span></p>
+    </div>
+
+    <header class="cover">
+      <div class="cover-rule" aria-hidden="true"></div>
+      <h1 class="cover-title"><small>월하사주 · 김지민 님의</small>사주 리포트</h1>
+      <p class="cover-sub">1992년 7월 18일 양력 · 음력 6월 19일 · 사시(09~11시) · 원숭이띠</p>
+      <p class="cover-pillars" aria-label="사주 여덟 글자: 임신, 정미, 을미, 신사">壬申 · 丁未 · 乙未 · 辛巳</p>
+      <div class="cover-foot">
+        <span>2027 丁未年 운세 수록</span>
+        <span>예시 리포트 · 2026. 12.</span>
+      </div>
+    </header>
+
+    <!-- 一. 사주 원국 -->
+    <article class="chapter" aria-labelledby="ch1-title">
+      <header class="chapter-head">
+        <span class="chapter-num" aria-hidden="true">一</span>
+        <h2 id="ch1-title">사주 원국</h2>
+        <span class="chapter-hanja" aria-hidden="true">四柱原局</span>
+      </header>
+
+      <ol class="pillars" aria-label="사주 원국 네 기둥 (시주, 일주, 월주, 연주 순)">
+        <li class="pillar">
+          <span class="pillar-label">시주</span>
+          <div class="cell" aria-label="천간 신금, 편관">
+            <span class="hanja el-metal">辛</span>
+            <span class="ko">신</span>
+            <span class="el-tag el-metal">金 금</span>
+            <span class="sipsin">편관</span>
+          </div>
+          <div class="cell-sep" aria-hidden="true"></div>
+          <div class="cell" aria-label="지지 사화, 상관">
+            <span class="hanja el-fire">巳</span>
+            <span class="ko">사</span>
+            <span class="el-tag el-fire">火 화</span>
+            <span class="sipsin">상관</span>
+          </div>
+        </li>
+        <li class="pillar day">
+          <span class="pillar-label">일주<span class="pillar-self">나</span></span>
+          <div class="cell" aria-label="천간 을목, 일간">
+            <span class="hanja el-wood">乙</span>
+            <span class="ko">을</span>
+            <span class="el-tag el-wood">木 목</span>
+            <span class="sipsin">일간</span>
+          </div>
+          <div class="cell-sep" aria-hidden="true"></div>
+          <div class="cell" aria-label="지지 미토, 편재">
+            <span class="hanja el-earth">未</span>
+            <span class="ko">미</span>
+            <span class="el-tag el-earth">土 토</span>
+            <span class="sipsin">편재</span>
+          </div>
+        </li>
+        <li class="pillar">
+          <span class="pillar-label">월주</span>
+          <div class="cell" aria-label="천간 정화, 식신">
+            <span class="hanja el-fire">丁</span>
+            <span class="ko">정</span>
+            <span class="el-tag el-fire">火 화</span>
+            <span class="sipsin">식신</span>
+          </div>
+          <div class="cell-sep" aria-hidden="true"></div>
+          <div class="cell" aria-label="지지 미토, 편재">
+            <span class="hanja el-earth">未</span>
+            <span class="ko">미</span>
+            <span class="el-tag el-earth">土 토</span>
+            <span class="sipsin">편재</span>
+          </div>
+        </li>
+        <li class="pillar">
+          <span class="pillar-label">연주</span>
+          <div class="cell" aria-label="천간 임수, 정인">
+            <span class="hanja el-water">壬</span>
+            <span class="ko">임</span>
+            <span class="el-tag el-water">水 수</span>
+            <span class="sipsin">정인</span>
+          </div>
+          <div class="cell-sep" aria-hidden="true"></div>
+          <div class="cell" aria-label="지지 신금, 정관">
+            <span class="hanja el-metal">申</span>
+            <span class="ko">신</span>
+            <span class="el-tag el-metal">金 금</span>
+            <span class="sipsin">정관</span>
+          </div>
+        </li>
+      </ol>
+
+      <p class="footnote">※ 표기 순서는 시주 · 일주 · 월주 · 연주입니다. 1992년 7월 18일 양력은 음력 6월 19일로, 절기 소서(7월 7일) 이후 대서(7월 22일) 이전에 들어 丁未월이 되었습니다. 사시(09:00~11:00) 기준 시주는 辛巳 — 만세력으로 확인한 예시 구성입니다.</p>
+    </article>
+
+    <!-- 二. 오행 분포 -->
+    <article class="chapter" aria-labelledby="ch2-title">
+      <header class="chapter-head">
+        <span class="chapter-num" aria-hidden="true">二</span>
+        <h2 id="ch2-title">오행 분포</h2>
+        <span class="chapter-hanja" aria-hidden="true">五行氣運</span>
+      </header>
+
+      <p class="chapter-lead">여덟 글자에 담긴 다섯 기운의 비율입니다. 막대 길이는 가장 많은 기운(2글자)을 가득 채운 기준입니다.</p>
+
+      <div class="ohaeng" role="img" aria-label="오행 분포: 목 1개 12.5퍼센트, 화 2개 25퍼센트, 토 2개 25퍼센트, 금 2개 25퍼센트, 수 1개 12.5퍼센트">
+        <div class="ohaeng-row">
+          <span class="ohaeng-name el-wood">木 <span class="ohaeng-kr">목</span></span>
+          <span class="ohaeng-track"><span class="ohaeng-bar bg-wood" style="--w: 50%"></span></span>
+          <span class="ohaeng-val">1 · 12.5%</span>
+        </div>
+        <div class="ohaeng-row">
+          <span class="ohaeng-name el-fire">火 <span class="ohaeng-kr">화</span></span>
+          <span class="ohaeng-track"><span class="ohaeng-bar bg-fire" style="--w: 100%"></span></span>
+          <span class="ohaeng-val">2 · 25%</span>
+        </div>
+        <div class="ohaeng-row">
+          <span class="ohaeng-name el-earth">土 <span class="ohaeng-kr">토</span></span>
+          <span class="ohaeng-track"><span class="ohaeng-bar bg-earth" style="--w: 100%"></span></span>
+          <span class="ohaeng-val">2 · 25%</span>
+        </div>
+        <div class="ohaeng-row">
+          <span class="ohaeng-name el-metal">金 <span class="ohaeng-kr">금</span></span>
+          <span class="ohaeng-track"><span class="ohaeng-bar bg-metal" style="--w: 100%"></span></span>
+          <span class="ohaeng-val">2 · 25%</span>
+        </div>
+        <div class="ohaeng-row">
+          <span class="ohaeng-name el-water">水 <span class="ohaeng-kr">수</span></span>
+          <span class="ohaeng-track"><span class="ohaeng-bar bg-water" style="--w: 50%"></span></span>
+          <span class="ohaeng-val">1 · 12.5%</span>
+        </div>
+      </div>
+
+      <div class="insight">
+        <p>불(火)과 흙(土), 쇠(金)가 고루 강하고 나무(木)와 물(水)이 옅습니다. 한여름 들판의 풀처럼 표현력과 현실 감각은 좋으니, 그늘이 되어 줄 물 — 충분한 잠, 수분, 나누는 대화 — 이 늘 함께 있으면 좋습니다.</p>
+      </div>
+    </article>
+
+    <!-- 三. 타고난 성향과 강점 -->
+    <article class="chapter" aria-labelledby="ch3-title">
+      <header class="chapter-head">
+        <span class="chapter-num" aria-hidden="true">三</span>
+        <h2 id="ch3-title">타고난 성향과 강점</h2>
+        <span class="chapter-hanja" aria-hidden="true">性情과 長點</span>
+      </header>
+
+      <div class="prose">
+        <p>을목(乙木) 일간은 담쟁이와 화초, 들풀의 기운입니다. 큰 나무처럼 곧게 뻗기보다 주변을 읽고 유연하게 휘어 오르지만, 한번 뿌리내린 곳에서는 결코 쉽게 꺾이지 않습니다. 한여름 未月의 볕 아래 태어난 을목이라 따뜻하고 생기 넘치는 기질을 타고났고, 월간에 세운 丁火 식신이 그 기운을 언어와 취향, 기획의 감각으로 드러냅니다.</p>
+
+        <blockquote class="pullquote">부드럽게 휘어지만, 뿌리내린 곳에서는 꺾이지 않는다.</blockquote>
+
+        <p>집념과 현실 감각도 만만치 않습니다. 일지와 월지에 나란히 앉은 未土 편재는 ‘생각만 하는 사람’이 아니라 결과를 손에 쥐려는 사람임을 보여 줍니다. 연간의 壬水 정인은 배움과 스승·윗사람의 인연을, 연지의 申金 정관은 스스로를 단정히 가다듬는 책임감을 상징합니다. 겉은 부드러워도 안쪽에는 또렷한 기준과 자존심이 있습니다.</p>
+
+        <p>다만 불과 흙이 고르게 강한 여름 사주라 마음이 조급해지거나, 해야 할 일을 안으로 쌓아 두고 혼자 눌러 담는 결이 있습니다. 물(水)이 옅은 만큼 ‘쉬어 가는 물길’을 일부러 챙길 때 타고난 장점이 가장 오래 빛납니다.</p>
+      </div>
+
+      <ul class="keywords" aria-label="핵심 키워드">
+        <li>유연한 적응력</li>
+        <li>섬세한 공감력</li>
+        <li>감각을 말로 풀어내는 힘</li>
+        <li>끝까지 챙기는 현실감각</li>
+        <li>조용한 책임감</li>
+      </ul>
+    </article>
+
+    <!-- 四. 2027년 정미년 운세 -->
+    <article class="chapter" aria-labelledby="ch4-title">
+      <header class="chapter-head">
+        <span class="chapter-num" aria-hidden="true">四</span>
+        <h2 id="ch4-title">2027년 정미년(丁未年) 운세</h2>
+        <span class="chapter-hanja" aria-hidden="true">丁未年 運勢</span>
+      </header>
+
+      <p class="chapter-lead">2027년 丁未년은 태어난 달의 기둥(丁未)이 한 해의 기둥으로 통째로 다시 찾아오는 해입니다. 원국에 이미 두 개인 未가 하나 더해져 未가 세 겹이 되고, 일간 乙木에게 丁은 식신(食神), 未는 편재(偏財) — 표현한 것이 결실로 이어지는 식신생재(食神生財)의 흐름이 열립니다. 다만 불과 흙이 한층 짙어지는 해라, 속도보다 호흡이 성패를 가릅니다.</p>
+
+      <ul class="year-keys" aria-label="2027년 키워드">
+        <li><b>表現</b> 표현</li>
+        <li><b>擴張</b> 확장</li>
+        <li><b>調律</b> 조율</li>
+      </ul>
+
+      <div class="fortunes wide">
+        <section class="fortune feature" aria-labelledby="f-total">
+          <header class="fortune-head">
+            <span class="fortune-mark" aria-hidden="true">總</span>
+            <h3 id="f-total">총운</h3>
+          </header>
+          <p>새로운 것을 세상에 꺼내 보이는 해입니다. 오래 품고 있던 생각이나 취미, 부업의 씨앗을 밖으로 드러내면 예상보다 반응이 좋습니다. 3~4월의 기운이 시작을 밀어 주고, 7~8월에 첫 결실이 보입니다. 한 해의 주제는 ‘벌리기’가 아니라 ‘고르기’ — 잘되는 한두 가지에 힘을 모으면 연말에 단단한 결과로 남습니다.</p>
+        </section>
+
+        <section class="fortune" aria-labelledby="f-money">
+          <header class="fortune-head">
+            <span class="fortune-mark" aria-hidden="true">財</span>
+            <h3 id="f-money">재물·사업운</h3>
+          </header>
+          <p>식신생재는 ‘재능이 돈이 되는’ 대표적인 조합입니다. 부업·콘텐츠·작은 사업·강의처럼 내 손으로 만들어 파는 일에서 기회가 보입니다. 未土 편재가 세 겹으로 겹치니 돈의 흐름은 커지지만 지출 욕심도 함께 커집니다. 수익의 3할은 손대지 않는 예비금으로 먼저 떼어 두고, 큰 투자·계약은 5~8월을 피해 9월 이후에 다시 점검하세요. 빌려주거나 보증을 서는 일은 올해의 火土에 이끌려 과감해지기 쉬우니 한 박자 늦춰 결정하는 편이 좋습니다.</p>
+        </section>
+
+        <section class="fortune" aria-labelledby="f-work">
+          <header class="fortune-head">
+            <span class="fortune-mark" aria-hidden="true">職</span>
+            <h3 id="f-work">직장·활동운</h3>
+          </header>
+          <p>기획, 강의, 콘텐츠, 영업, 사람을 설득하는 자리에서 존재감이 커집니다. 丁火 식신은 머릿속을 말과 글로 꺼내는 힘이라 발표·제안·포트폴리오 정리에 특히 유리합니다. 반면 달의 기둥 丁未가 겹치는 해에는 같은 일이 두 번, 세 번 반복되거나 서류가 늦어질 수 있으니 중요한 절차는 마감보다 일주일 먼저 마무리하세요. 이직·이동운도 있으나, 옮김은 3~4월 또는 9월 이후가 안정적입니다.</p>
+        </section>
+
+        <section class="fortune" aria-labelledby="f-people">
+          <header class="fortune-head">
+            <span class="fortune-mark" aria-hidden="true">緣</span>
+            <h3 id="f-people">인연·인간관계운</h3>
+          </header>
+          <p>未는 감정을 곡식 창고처럼 안에 쌓아 두는 자리입니다. 올해는 그 창고가 세 겹이 되어 서운함과 기대가 차곡차곡 쌓이기 쉬우므로, 丁火의 밝음으로 ‘말로 꺼내는’ 연습이 필요합니다. 애정운은 따뜻한 표현을 조금 더할수록 깊어지고, 새 인연은 한여름보다 봄과 초겨울에 들어옵니다. 나에게 물(水)의 여유를 주는 — 조급하게 밀지 않고 차분히 조언해 주는 — 사람이 올해의 귀인입니다.</p>
+        </section>
+
+        <section class="fortune" aria-labelledby="f-health">
+          <header class="fortune-head">
+            <span class="fortune-mark" aria-hidden="true">康</span>
+            <h3 id="f-health">건강·컨디션</h3>
+          </header>
+          <p>火土가 건조한 해라 수분 부족, 눈·목의 피로, 혈압·심혈관, 위장·비위의 피로가 먼저 신호를 보냅니다. 특히 7~8월(未·申月)에는 더위와 과로가 겹치니 중요한 일정은 오전으로 모으고 오후는 비워 두세요. 밤늦은 카페인과 매운 자극식, 야근을 줄이고 물·보리차·제철 과일로 몸의 물길을 채우는 것이 가장 좋은 처방입니다. 水氣가 옅은 해에는 ‘쉬는 것도 일정’이라는 원칙이 잘 듣습니다.</p>
+        </section>
+      </div>
+    </article>
+
+    <!-- 五. 상반기·하반기 흐름 & 실천 조언 -->
+    <article class="chapter" aria-labelledby="ch5-title">
+      <header class="chapter-head">
+        <span class="chapter-num" aria-hidden="true">五</span>
+        <h2 id="ch5-title">상반기·하반기 흐름과 실천 조언</h2>
+        <span class="chapter-hanja" aria-hidden="true">流月攻略</span>
+      </header>
+
+      <div class="flow-grid">
+        <section class="flow-col" aria-labelledby="flow-1">
+          <h3 id="flow-1">상반기 <small>1~6월</small></h3>
+          <ol class="flow-list">
+            <li>
+              <span class="flow-when">1~2월</span>
+              <div><b>정비의 달</b><p>겨울 기운이 가시며 계획을 세우고, 공부·서류·환경을 정리하기 좋은 때입니다.</p></div>
+            </li>
+            <li>
+              <span class="flow-when">3~4월</span>
+              <div><b>시작의 달</b><p>木氣가 오르는 봄. 새 프로젝트 착수, 배움, 사람과의 인연에 좋습니다.</p></div>
+            </li>
+            <li>
+              <span class="flow-when">5~6월</span>
+              <div><b>조절의 달</b><p>火氣가 강해져 의욕이 앞섭니다. 과로와 지출을 특히 살피세요.</p></div>
+            </li>
+          </ol>
+        </section>
+
+        <section class="flow-col" aria-labelledby="flow-2">
+          <h3 id="flow-2">하반기 <small>7~12월</small></h3>
+          <ol class="flow-list">
+            <li>
+              <span class="flow-when">7~8월</span>
+              <div><b>결실의 달</b><p>재물과 사업의 첫 열매. 계약·거래·판매가 움직입니다.</p></div>
+            </li>
+            <li>
+              <span class="flow-when">9~10월</span>
+              <div><b>점검의 달</b><p>金氣가 드니 지출과 결정을 다시 확인하고, 감정 기복을 다스리세요.</p></div>
+            </li>
+            <li>
+              <span class="flow-when">11~12월</span>
+              <div><b>회복의 달</b><p>水氣가 들어와 몸과 마음을 채우고, 마무리·저축에 좋습니다.</p></div>
+            </li>
+          </ol>
+        </section>
+      </div>
+
+      <h3 class="actions-title">실천 조언 3가지</h3>
+      <ol class="actions">
+        <li>
+          <span class="action-num" aria-hidden="true">一</span>
+          <div><b>아침에 물 한 잔, 밤 11시 전에 잠자기</b><p>옅은 水氣를 채우는 가장 확실한 루틴입니다.</p></div>
+        </li>
+        <li>
+          <span class="action-num" aria-hidden="true">二</span>
+          <div><b>아이디어는 3개월에 하나만 골라 작게 수익화하기</b><p>식신생재를 현실로 옮기는 리듬입니다.</p></div>
+        </li>
+        <li>
+          <span class="action-num" aria-hidden="true">三</span>
+          <div><b>5~8월의 큰 지출·큰 결정은 하루 재운 뒤, 문서는 두 번 읽기</b><p>火土가 넘치는 달의 실수를 막아 줍니다.</p></div>
+        </li>
+      </ol>
+    </article>
+
+    <!-- 재구매 · 단골 혜택 -->
+    <section class="loyalty" aria-labelledby="loyalty-title">
+      <header class="chapter-head">
+        <span class="chapter-num" aria-hidden="true">惠</span>
+        <h2 id="loyalty-title">재구매 · 단골 혜택</h2>
+        <span class="chapter-hanja" aria-hidden="true">再訪特典</span>
+      </header>
+      <p class="loyalty-lead">다음 리포트를 기다리는 단골손님을 위한 세 가지 혜택입니다.</p>
+
+      <section class="stamp-card" aria-labelledby="stamp-title">
+        <header class="stamp-head">
+          <h3 id="stamp-title">단골 스탬프</h3>
+          <span class="stamp-count" id="stamp-count">0 / 3</span>
+        </header>
+        <div class="stamp-grid">
+          <button type="button" class="stamp-btn" data-stamp="0" aria-pressed="false">
+            <span class="stamp-seal" aria-hidden="true">壹</span>
+            <span class="stamp-name">1회 구매 완료</span>
+          </button>
+          <button type="button" class="stamp-btn" data-stamp="1" aria-pressed="false">
+            <span class="stamp-seal" aria-hidden="true">貳</span>
+            <span class="stamp-name">2회차 3,000원 할인</span>
+          </button>
+          <button type="button" class="stamp-btn" data-stamp="2" aria-pressed="false">
+            <span class="stamp-seal" aria-hidden="true">參</span>
+            <span class="stamp-name">3회차 1:1 추가 질문 무료</span>
+          </button>
+        </div>
+        <p class="stamp-flow">1회 구매 완료 → 2회차 3,000원 할인 → 3회차 1:1 추가 질문 무료</p>
+        <p class="stamp-status" id="stamp-status" role="status" aria-live="polite">스탬프를 눌러 단골 혜택을 확인해 보세요. (이 화면에만 임시 저장)</p>
+      </section>
+
+      <div class="coupon-ticket">
+        <div class="coupon-info">
+          <span class="coupon-label">재방문 쿠폰 코드</span>
+          <strong class="coupon-code" id="coupon-code">AGAIN3000</strong>
+          <span class="coupon-desc">신청 화면의 쿠폰 칸에 입력하면 <b>-3,000원</b>이 즉시 할인됩니다.</span>
+        </div>
+        <div class="coupon-actions">
+          <button type="button" class="btn-ghost coupon-copy" id="copy-coupon-btn">복사</button>
+          <button type="button" class="btn-primary coupon-use" id="use-coupon-btn">쿠폰 적용하고 신청하기 →</button>
+        </div>
+        <p class="copy-status coupon-copy-status" id="coupon-copy-status" role="status" aria-live="polite"></p>
+      </div>
+
+      <section class="season-box" aria-labelledby="season-title">
+        <h3 id="season-title">다음 시즌 알림</h3>
+        <p>2027년 1월 운세와 입춘 대운은 [인기] 종합 사주 + 12개월 상세 리포트에 담겨 있습니다. 새해 첫 달부터 흐름을 놓치지 않게 미리 신청해 보세요.</p>
+        <button type="button" class="btn-primary" data-goto-plan="full">2027 종합 사주 + 12개월 상세 신청하기 →</button>
+      </section>
+    </section>
+
+    <!-- closing -->
+    <footer class="closing">
+      <p class="closing-line">서두르지 않아도 괜찮습니다. 을목의 계절은, 뿌리내린 곳에서 반드시 옵니다.</p>
+      <div class="seal lg" aria-hidden="true"><span>智</span><span>敏</span><span>之</span><span>印</span></div>
+      <p class="closing-caption">김지민 님의 낙관 · 예시 리포트</p>
+      <div>
+        <!-- 미니앱 전용 링크를 일반 웹에서 동작하는 카카오톡 오픈채팅 링크로 교체 -->
+        <a class="prompt-link" href="https://open.kakao.com/o/sfpxKw2i">구성·말투 상담하기</a>
+      </div>
+      <p class="disclaimer">이 리포트는 예시 인물 김지민 님으로 보여 드리는 예시 리포트입니다. 손님께서 신청하신 리포트는 생년월일시에 맞춰 1:1로 개별 작성해 드립니다.</p>
+    </footer>
+  </section>
+
+  <!-- ================= TAB 3: 신청 화면 ================= -->
+  <section id="panel-apply" class="panel" role="tabpanel" aria-labelledby="tab-apply" tabindex="0" hidden>
+
+    <header class="apply-head">
+      <p class="apply-badge">1:1 맞춤 사주 · 오픈채팅 신청</p>
+      <h1 class="apply-title">월하사주 리포트 신청</h1>
+      <p class="apply-lead">필요한 풀이를 고르고 정보를 적어 주시면, 입금 금액과 카카오톡으로 보낼 신청 문구를 한 번에 정리해 드립니다.</p>
+      <p class="pick-note" id="pick-note" role="status" aria-live="polite" hidden></p>
+    </header>
+
+    <form id="apply-form" novalidate>
+
+      <!-- 1. 상품 선택 -->
+      <fieldset class="block">
+        <legend class="block-legend"><span class="legend-num" aria-hidden="true">一</span>상품 선택</legend>
+        <div class="plans">
+
+          <label class="plan">
+            <input type="radio" name="plan" value="core" checked>
+            <span class="plan-body">
+              <span class="plan-tags"><span class="plan-tag">입문</span><span class="plan-rec">첫 구매 추천</span></span>
+              <span class="plan-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+              <span class="plan-name">2027 정미년 핵심 총운</span>
+              <span class="plan-desc">2027년 한 해의 핵심 흐름과 실천 포인트만 담은 입문 리포트 (A4 2장 분량)</span>
+              <span class="plan-price">10,000<small>원</small></span>
+            </span>
+          </label>
+
+          <label class="plan">
+            <input type="radio" name="plan" value="full">
+            <span class="plan-body">
+              <span class="plan-tags"><span class="plan-tag hot">인기</span><span class="plan-rec">가장 많이 선택</span></span>
+              <span class="plan-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+              <span class="plan-name">종합 사주 + 12개월 상세</span>
+              <span class="plan-desc">사주 원국·성향 + 2027년 5대 운세 + 12개월 상세 흐름 (A4 4장 분량)</span>
+              <span class="plan-price">29,000<small>원</small></span>
+            </span>
+          </label>
+
+          <label class="plan">
+            <input type="radio" name="plan" value="match">
+            <span class="plan-body">
+              <span class="plan-tags"><span class="plan-tag">궁합</span><span class="plan-rec">2인 궁합</span></span>
+              <span class="plan-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+              <span class="plan-name">연인 · 부부 · 동업자 궁합</span>
+              <span class="plan-desc">상대방 생년월일만 입력하면 관계별로 풀어 드리는 궁합 리포트</span>
+              <span class="plan-price">25,000<small>원</small></span>
+            </span>
+          </label>
+
+          <label class="plan">
+            <input type="radio" name="plan" value="deep">
+            <span class="plan-body">
+              <span class="plan-tags"><span class="plan-tag">심층</span><span class="plan-rec">고민 1건 밀착</span></span>
+              <span class="plan-check" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span>
+              <span class="plan-name">1:1 고민 Q&amp;A · 택일</span>
+              <span class="plan-desc">가장 궁금한 고민 1건 심층 풀이 + 후속 질문 1회 답변 + 택일</span>
+              <span class="plan-price">45,000<small>원</small></span>
+            </span>
+          </label>
+
+        </div>
+
+        <div class="coupon-box" id="coupon-box">
+          <label class="field-label" for="f-coupon">재구매 쿠폰 코드 <span class="optional">선택</span></label>
+          <div class="coupon-row">
+            <input id="f-coupon" name="coupon" type="text" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="쿠폰 코드 입력 (예: AGAIN3000)">
+            <button type="button" class="chip-toggle coupon-apply" id="coupon-apply">적용</button>
+          </div>
+          <p class="coupon-status" id="coupon-status" role="status" aria-live="polite">재방문 쿠폰 AGAIN3000을 입력하면 -3,000원이 즉시 차감됩니다.</p>
+        </div>
+      </fieldset>
+
+      <!-- 2. 손님 정보 -->
+      <fieldset class="block">
+        <legend class="block-legend"><span class="legend-num" aria-hidden="true">二</span>손님 정보</legend>
+
+        <div class="field">
+          <label for="f-name">이름</label>
+          <input id="f-name" name="name" type="text" autocomplete="name" placeholder="신청자 성함" required aria-describedby="err-name">
+          <p class="field-error" id="err-name" hidden>성함을 입력해 주세요.</p>
+        </div>
+
+        <div class="field-row">
+          <div class="field">
+            <span class="field-label" id="gender-label">성별</span>
+            <div class="choice" role="radiogroup" aria-labelledby="gender-label">
+              <label class="choice-opt"><input type="radio" name="gender" value="여성" checked><span>여성</span></label>
+              <label class="choice-opt"><input type="radio" name="gender" value="남성"><span>남성</span></label>
+            </div>
+          </div>
+          <div class="field">
+            <span class="field-label" id="cal-label">달력</span>
+            <div class="choice" role="radiogroup" aria-labelledby="cal-label">
+              <label class="choice-opt"><input type="radio" name="calendar" value="양력" checked><span>양력</span></label>
+              <label class="choice-opt"><input type="radio" name="calendar" value="음력"><span>음력</span></label>
+            </div>
+          </div>
+        </div>
+
+        <div class="field">
+          <label for="f-birthdate">생년월일</label>
+          <input id="f-birthdate" name="birthdate" type="date" min="1930-01-01" max="2026-12-31" required aria-describedby="err-birthdate">
+          <p class="field-error" id="err-birthdate" hidden>생년월일을 선택해 주세요.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-birthtime">출생시간 <span class="optional">선택</span></label>
+          <div class="time-row">
+            <input id="f-birthtime" name="birthtime" type="time">
+            <button type="button" class="chip-toggle" id="time-unknown" aria-pressed="false">모름</button>
+          </div>
+          <p class="field-hint" id="time-hint">태어난 시각을 모르면 ‘모름’을 눌러 주세요. 시간을 모르는 경우 시주를 제외하고 풀이합니다.</p>
+        </div>
+
+        <div class="partner-box" id="partner-box" hidden>
+          <p class="partner-title">궁합 상대 정보 <span class="optional">궁합 상품 전용</span></p>
+          <div class="field">
+            <label for="f-partner-birthdate">상대방 생년월일</label>
+            <input id="f-partner-birthdate" name="partner-birthdate" type="date" min="1930-01-01" max="2026-12-31" aria-describedby="err-partner-birthdate">
+            <p class="field-error" id="err-partner-birthdate" hidden>상대방 생년월일을 선택해 주세요.</p>
+          </div>
+          <div class="field">
+            <span class="field-label" id="relation-label">관계</span>
+            <div class="choice" role="radiogroup" aria-labelledby="relation-label">
+              <label class="choice-opt"><input type="radio" name="relation" value="연인" checked><span>연인</span></label>
+              <label class="choice-opt"><input type="radio" name="relation" value="부부"><span>부부</span></label>
+              <label class="choice-opt"><input type="radio" name="relation" value="동업자"><span>동업자</span></label>
+            </div>
+          </div>
+          <p class="field-hint">양력 기준으로 선택해 주세요. 관계에 따라 궁합 풀이의 관점이 달라집니다.</p>
+        </div>
+
+        <div class="field">
+          <label for="f-concern">가장 궁금한 고민 <span class="optional">선택</span></label>
+          <textarea id="f-concern" name="concern" rows="3" placeholder="예) 2027년 이직운과 재물운이 궁금해요."></textarea>
+        </div>
+
+        <div class="field">
+          <label for="f-contact">리포트 받을 연락처 / 이메일</label>
+          <input id="f-contact" name="contact" type="text" inputmode="email" autocomplete="off" placeholder="이메일 또는 카카오톡 ID" required aria-describedby="err-contact">
+          <p class="field-error" id="err-contact" hidden>연락처 또는 이메일을 적어 주세요.</p>
+        </div>
+
+        <p class="form-privacy">입력하신 정보는 리포트 작성에만 쓰이며, 오픈채팅으로 직접 보내실 때 전달됩니다.</p>
+      </fieldset>
+
+      <!-- 3. 입금 안내 -->
+      <fieldset class="block">
+        <legend class="block-legend"><span class="legend-num" aria-hidden="true">三</span>입금 안내</legend>
+        <div class="pay-box">
+          <div class="pay-top">
+            <div>
+              <p class="pay-plan" id="pay-plan">[입문] 2027 정미년 핵심 총운</p>
+              <p class="pay-amount" id="pay-amount">10,000<small>원</small></p>
+            </div>
+            <div class="seal sm" aria-hidden="true"><span>入</span><span>金</span></div>
+          </div>
+          <dl class="pay-dl">
+            <div><dt>상품 금액</dt><dd id="pay-list">10,000원</dd></div>
+            <div id="pay-row-discount" hidden><dt>쿠폰 할인</dt><dd class="discount" id="pay-discount">-3,000원 (AGAIN3000)</dd></div>
+            <div class="pay-account-row">
+              <dt>입금 계좌</dt>
+              <dd class="pay-account-dd">
+                <span class="pay-account-text" id="pay-account-text">하나은행 <span id="pay-account-num">392-910397-03007</span></span>
+                <button type="button" class="btn-copy-account" id="copy-account-btn">계좌 복사</button>
+              </dd>
+            </div>
+            <div><dt>예금주</dt><dd>강동철</dd></div>
+            <div><dt>입금자명</dt><dd>신청자 성함과 동일하게</dd></div>
+          </dl>
+          <p class="pay-copy-status" id="account-copy-status" role="status" aria-live="polite"></p>
+          <p class="pay-note">※ 계좌번호를 복사해 입금해 주세요. 입금이 확인되면 영업일 1~2일 안에 작성한 리포트를 보내 드립니다.</p>
+        </div>
+
+        <div class="contact-box">
+          <p class="contact-title">신청 전 문의 · 상담</p>
+          <p class="contact-lead">신청서를 다 적고 <b>[신청 내용 확인하기]</b>를 누르면 확인 창이 열려요. 아래 순서대로 보내 주세요. 궁금한 점이 있을 때만 <b>오픈채팅 상담하기</b>를 이용해 주세요.</p>
+          <div class="flow-guide" role="note" aria-label="신청 방법 1·2단계 안내">
+            <p class="flow-guide-title">신청 방법 · 이 순서대로!</p>
+            <p class="flow-step one"><span class="flow-num" aria-hidden="true">①</span><span>먼저 <b class="flow-em">[신청 문구 복사]</b> 버튼을 눌러 주세요</span></p>
+            <p class="flow-arrow" aria-hidden="true">▼</p>
+            <p class="flow-step two"><span class="flow-num" aria-hidden="true">②</span><span><b class="flow-em">오픈채팅</b>으로 이동해 채팅창에 <u>길게 눌러 [붙여넣기]</u> 전송!</span></p>
+          </div>
+          <a class="btn-openchat consult" data-openchat="consult" href="https://open.kakao.com/o/sfpxKw2i">오픈채팅 상담하기</a>
+        </div>
+      </fieldset>
+
+      <!-- sticky bottom action bar -->
+      <div class="apply-bar">
+        <div class="apply-bar-inner">
+          <div class="apply-sum">
+            <span class="apply-sum-label" id="bar-label">입금 금액</span>
+            <strong class="apply-sum-price" id="bar-amount">10,000원</strong>
+          </div>
+          <button type="submit" class="btn-primary" id="submit-btn">신청 내용 확인하기</button>
+        </div>
+      </div>
+
+    </form>
+  </section>
+
+</main>
+
+<!-- ================= 확인 모달 ================= -->
+<div class="modal-layer" id="modal-layer" hidden>
+  <div class="modal-scrim" data-close></div>
+  <div class="modal-card" id="modal-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-head">
+      <div class="seal sm" aria-hidden="true"><span>受</span><span>付</span></div>
+      <h2 class="modal-title" id="modal-title">신청 접수 확인</h2>
+    </div>
+
+    <p class="modal-sub">아래 순서대로 신청 문구를 복사해 카카오톡 오픈채팅으로 보내 주시고, 안내된 금액을 입금해 주세요.</p>
+
+    <div class="flow-guide" id="modal-flow-guide" role="note" aria-label="신청 방법 1·2단계 안내">
+      <p class="flow-guide-title">신청 방법 · 이 순서대로!</p>
+      <p class="flow-step one"><span class="flow-num" aria-hidden="true">①</span><span>먼저 <b class="flow-em">[신청 문구 복사]</b> 버튼을 눌러 주세요</span></p>
+      <p class="flow-arrow" aria-hidden="true">▼</p>
+      <p class="flow-step two"><span class="flow-num" aria-hidden="true">②</span><span><b class="flow-em">오픈채팅</b>으로 이동해 채팅창에 <u>길게 눌러 [붙여넣기]</u> 전송!</span></p>
+    </div>
+
+    <dl class="modal-summary">
+      <div><dt>상품</dt><dd id="sum-plan">[입문] 2027 정미년 핵심 총운</dd></div>
+      <div><dt>상품 금액</dt><dd id="sum-list">10,000원</dd></div>
+      <div id="sum-discount-row" hidden><dt>쿠폰 할인</dt><dd id="sum-discount">-3,000원 (AGAIN3000)</dd></div>
+      <div><dt>입금 금액</dt><dd id="sum-pay">10,000원</dd></div>
+      <div><dt>입금 계좌</dt><dd>하나은행 392-910397-03007 (예금주: 강동철)</dd></div>
+      <div id="sum-partner-row" hidden><dt>궁합 상대</dt><dd id="sum-partner">연인 · 양력 1995년 3월 2일</dd></div>
+      <div><dt>이름</dt><dd id="sum-name">김지민 (여성)</dd></div>
+      <div><dt>생년월일</dt><dd id="sum-birth">양력 1992년 7월 18일</dd></div>
+      <div><dt>출생시간</dt><dd id="sum-time">09:00 (사시)</dd></div>
+      <div><dt>궁금한 고민</dt><dd id="sum-concern">직접 적지 않음</dd></div>
+      <div><dt>연락처</dt><dd id="sum-contact">-</dd></div>
+    </dl>
+
+    <p class="copy-label" id="copy-label">카톡 복사용 신청 문구</p>
+    <pre class="copy-text" id="copy-text" tabindex="0" aria-labelledby="copy-label"></pre>
+
+    <div class="modal-actions">
+      <button type="button" class="btn-primary" id="copy-btn">신청 문구 복사</button>
+      <button type="button" class="btn-ghost" data-close>닫기</button>
+    </div>
+    <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+
+    <div class="modal-chat">
+      <a class="btn-openchat" data-openchat="apply" href="https://open.kakao.com/o/sfpxKw2i">② 오픈채팅으로 이동해 신청 문구 보내기 →</a>
+      <p class="chat-hint" id="chat-hint">버튼을 누르면 신청 문구가 자동으로 한 번 더 복사돼요. 오픈채팅 채팅창을 길게 눌러 붙여넣기 해 주세요.</p>
+    </div>
+  </div>
+</div>
+
+<!-- ================= 토스트 알림 ================= -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  'use strict';
+
+  var $ = function (sel, root) { return (root || document).querySelector(sel); };
+  var $$ = function (sel, root) { return Array.prototype.slice.call((root || document).querySelectorAll(sel)); };
+
+  /* 개인 신상(이름·생년월일·연락처·고민 등)은 localStorage에 절대 저장하지 않는다.
+     미니앱의 localStorage는 모두에게 공유되는 자리라 다른 방문자에게 노출될 수 있으므로,
+     입력값은 이 브라우저 탭/세션 전용인 sessionStorage에만 임시 보관한다(탭을 닫으면 사라짐). */
+  var mem = {};
+  var store = {
+    get: function (k) { try { return sessionStorage.getItem(k); } catch (e) { return Object.prototype.hasOwnProperty.call(mem, k) ? mem[k] : null; } },
+    set: function (k, v) { try { sessionStorage.setItem(k, v); } catch (e) { mem[k] = v; } }
+  };
+
+  /* ---------- 탭 전환 (홈 · 리포트 · 신청) ---------- */
+  var tabs = $$('.seg-btn');
+  var panels = { home: $('#panel-home'), report: $('#panel-report'), apply: $('#panel-apply') };
+
+  function setTab(tab, opts) {
+    opts = opts || {};
+    if (!panels[tab]) tab = 'home';
+    document.body.dataset.tab = tab;
+    tabs.forEach(function (btn) {
+      var on = btn.dataset.tab === tab;
+      btn.setAttribute('aria-selected', on ? 'true' : 'false');
+      btn.tabIndex = on ? 0 : -1;
+    });
+    Object.keys(panels).forEach(function (name) { panels[name].hidden = name !== tab; });
+    var panel = panels[tab];
+    panel.classList.remove('panel-in');
+    void panel.offsetWidth;
+    if (!opts.silent) panel.classList.add('panel-in');
+    if (!opts.keepScroll) window.scrollTo(0, 0);
+    store.set('saju-tab', tab);
+  }
+
+  tabs.forEach(function (btn, idx) {
+    btn.addEventListener('click', function () { setTab(btn.dataset.tab); });
+    btn.addEventListener('keydown', function (e) {
+      if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft' && e.key !== 'Home' && e.key !== 'End') return;
+      e.preventDefault();
+      var next = idx;
+      if (e.key === 'ArrowRight') next = (idx + 1) % tabs.length;
+      if (e.key === 'ArrowLeft') next = (idx + tabs.length - 1) % tabs.length;
+      if (e.key === 'Home') next = 0;
+      if (e.key === 'End') next = tabs.length - 1;
+      tabs[next].focus();
+      setTab(tabs[next].dataset.tab);
+    });
+  });
+
+  /* ---------- 홈 : 오늘의 기운 (로컬 날짜 기준으로 매일 바뀜) ---------- */
+  var WEEKDAYS = ['일요일', '월요일', '화요일', '수요일', '목요일', '금요일', '토요일'];
+
+  var LUCKY_COLORS = [
+    { name: '쪽빛 남색', hex: '#2a4f7c' },
+    { name: '물빛 청록', hex: '#2f6f7a' },
+    { name: '이끼 초록', hex: '#2f6a45' },
+    { name: '한지 황토', hex: '#8a5a14' },
+    { name: '주사 붉은빛', hex: '#a3382c' },
+    { name: '먹빛 회색', hex: '#58606e' }
+  ];
+  var LUCKY_NUMBERS = [1, 2, 3, 4, 6, 7, 8, 9];
+  var LUCKY_TIMES = [
+    { range: '오전 5~7시', sikan: '묘시' },
+    { range: '오전 7~9시', sikan: '진시' },
+    { range: '오전 9~11시', sikan: '사시' },
+    { range: '오전 11시~오후 1시', sikan: '오시' },
+    { range: '오후 1~3시', sikan: '미시' },
+    { range: '오후 3~5시', sikan: '신시' },
+    { range: '오후 5~7시', sikan: '유시' },
+    { range: '오후 7~9시', sikan: '술시' },
+    { range: '밤 9~11시', sikan: '해시' }
+  ];
+
+  var MOOD_TEXT = {
+    money: {
+      hi: [
+        '작은 결실이 보이는 날 — 들어오는 흐름을 놓치지 마세요.',
+        '생각해 둔 일이 수입으로 이어지기 쉬운 날이에요.'
+      ],
+      mid: [
+        '무리만 하지 않으면 안정적으로 흐르는 날이에요.',
+        '지출은 한 번만 더 따져 보면 한 끗이 남습니다.'
+      ],
+      lo: [
+        '큰 지출이나 계약은 하루 미루는 편이 좋아요.',
+        '오늘만 하는 소비를 조심하면 그만큼 남는 날이에요.'
+      ]
+    },
+    people: {
+      hi: [
+        '먼저 건넨 한마디가 기분 좋은 연결로 돌아와요.',
+        '오래된 인연에게 연락하기 좋은 날이에요.'
+      ],
+      mid: [
+        '익숙한 사람과의 대화가 힘이 되어 주는 날이에요.',
+        '듣는 쪽에 한 발 더 서면 관계가 부드러워져요.'
+      ],
+      lo: [
+        '서운한 말은 한 박자 쉬었다 꺼내는 게 좋아요.',
+        '약속을 조금만 줄여도 마음이 한결 가벼워집니다.'
+      ]
+    },
+    body: {
+      hi: [
+        '몸도 마음도 가벼워요. 새 루틴을 시작하기 좋은 날이에요.',
+        '컨디션이 잘 받쳐 주니 미뤄 둔 일도 해볼 만해요.'
+      ],
+      mid: [
+        '평소 페이스 유지 — 물을 자주 한 모금씩 챙기세요.',
+        '점심 뒤 짧은 산책이 오후의 집중력을 살려 줍니다.'
+      ],
+      lo: [
+        '피로가 쌓이기 쉬운 날 — 일찍 쉬는 게 가장 좋은 보약이에요.',
+        '오늘은 욕심내지 말고 일찍 잠자리에 드는 게 이깁니다.'
+      ]
+    }
+  };
+
+  var ADVICE = [
+    '아침에 물 한 잔을 마시고, 오늘 할 일은 세 가지로만 줄여 보세요.',
+    '떠오른 아이디어는 메모 한 줄로 남겨 두면 결실로 이어집니다.',
+    '큰 결정은 하루 묵혔다가 아침에 다시 보세요. 그게 오늘의 최선입니다.',
+    '누군가에게 고마웠던 말을 한 번 꺼내 보세요. 관계의 물길이 트입니다.',
+    '5분이라도 걸어서 바람을 쐬면 막혀 있던 생각이 풀립니다.',
+    '지출은 필요한 것과 기분 전환을 나눠서 기록해 보세요.',
+    '밤 11시 전에 불을 끄면 내일의 집중력이 달라집니다.',
+    '서두르는 대신 오늘 한 가지에만 끝까지 마무리해 보세요.',
+    '말로 꺼내기만 해도 절반은 해결됩니다. 혼자 쌓아 두지 마세요.',
+    '초록빛이나 푸른빛 소품이 오늘의 기운을 부드럽게 채워 줍니다.',
+    '작은 성취도 소리 내어 칭찬해 주세요. 그 기운이 다음 걸음이 됩니다.',
+    '커피 대신 미지근한 물이나 보리차 한 잔, 오늘은 특히 잘 듣습니다.'
+  ];
+
+  var MONTH_FLOW = [
+    '정비의 달 — 계획을 세우고 서류와 환경을 정리하기 좋아요.',
+    '준비의 달 — 입춘과 함께 새 기운이 들어요. 한 해의 방향을 정해 보세요.',
+    '시작의 달 — 배움과 새 프로젝트, 사람과의 인연이 열립니다.',
+    '제안의 달 — 먼저 건네는 한마디가 좋은 반응을 얻어요.',
+    '확장의 달 — 의욕이 앞서니 과로와 지출을 조심하세요.',
+    '조율의 달 — 속도를 반으로 줄이면 오히려 결과가 좋아요.',
+    '결실의 달 — 재물과 사업의 첫 열매가 보입니다.',
+    '수확의 달 — 계약과 판매가 움직이니 더위와 과로를 살피세요.',
+    '점검의 달 — 지출과 결정을 다시 확인하고 감정 기복을 다스려요.',
+    '정리의 달 — 불필요한 약속을 덜어 내고 나에게 집중하세요.',
+    '회복의 달 — 물의 기운이 들어와 몸과 마음을 채우기 좋아요.',
+    '마무리의 달 — 저축과 정리, 그리고 다음 해의 씨앗을 심으세요.'
+  ];
+
+  function seededRng(seed) {
+    var s = (seed % 2147483646) + 1;
+    return function () {
+      s = (s * 48271) % 2147483647;
+      return (s - 1) / 2147483646;
+    };
+  }
+
+  function pickOne(arr, rng) {
+    return arr[Math.floor(rng() * arr.length) % arr.length];
+  }
+
+  function lvlOf(v) {
+    return v >= 85 ? 'hi' : v >= 73 ? 'mid' : 'lo';
+  }
+
+  function renderToday() {
+    var now = new Date();
+    var y = now.getFullYear(), m = now.getMonth() + 1, d = now.getDate();
+    var rng = seededRng(y * 10000 + m * 100 + d + 17);
+
+    $('#today-date').textContent = y + '년 ' + m + '월 ' + d + '일 ' + WEEKDAYS[now.getDay()];
+
+    var scores = {
+      money: 64 + Math.floor(rng() * 32),
+      people: 64 + Math.floor(rng() * 32),
+      body: 64 + Math.floor(rng() * 32)
+    };
+    var total = Math.round((scores.money + scores.people + scores.body) / 3);
+    var desc = total >= 88 ? '눈부신 흐름' : total >= 80 ? '기운이 열리는 날' : total >= 72 ? '차분히 흐르는 날' : '호흡을 고르면 좋은 날';
+
+    var scoreEl = $('#energy-score');
+    scoreEl.style.setProperty('--p', String(total));
+    scoreEl.setAttribute('aria-label', '오늘의 기운 지수 ' + total + '점');
+    $('#energy-num').textContent = String(total);
+    $('#energy-desc').textContent = desc;
+
+    ['money', 'people', 'body'].forEach(function (key) {
+      var v = scores[key];
+      $('#mood-' + key + '-val').textContent = String(v);
+      $('#mood-' + key + '-bar').style.setProperty('--w', v + '%');
+      $('#mood-' + key + '-text').textContent = pickOne(MOOD_TEXT[key][lvlOf(v)], rng);
+    });
+
+    var color = pickOne(LUCKY_COLORS, rng);
+    $('#luck-color-dot').style.background = color.hex;
+    $('#luck-color-text').textContent = color.name;
+    $('#luck-num').textContent = String(pickOne(LUCKY_NUMBERS, rng));
+    var lt = pickOne(LUCKY_TIMES, rng);
+    $('#luck-time').textContent = lt.range;
+    $('#luck-time-sub').textContent = lt.sikan;
+    $('#energy-advice').textContent = pickOne(ADVICE, rng);
+  }
+
+  function renderMonth() {
+    var m = new Date().getMonth();
+    $('#month-title').textContent = (m + 1) + '월의 흐름';
+    $('#month-summary').textContent = MONTH_FLOW[m];
+  }
+
+  /* ---------- 리포트 : 단골 스탬프 (sessionStorage) ---------- */
+  var STAMP_KEY = 'saju-stamps';
+  var stampBtns = $$('.stamp-btn');
+  var stampStatus = $('#stamp-status');
+  var stampCount = $('#stamp-count');
+  var STAMP_MSG = [
+    '스탬프를 눌러 단골 혜택을 확인해 보세요. (이 화면에만 임시 저장)',
+    '스탬프 1개를 찍었어요. 2회차에는 3,000원 할인 쿠폰이 준비되어 있어요.',
+    '스탬프 2개! 재방문 쿠폰 AGAIN3000으로 3,000원을 바로 할인받을 수 있어요.',
+    '세 스탬프 완성! 3회차 1:1 추가 질문 무료 혜택이 열렸어요.'
+  ];
+
+  function readStamps() {
+    var raw = store.get(STAMP_KEY) || '';
+    var out = [false, false, false];
+    raw.split(',').forEach(function (part) {
+      var i = parseInt(part, 10);
+      if (i >= 0 && i < 3) out[i] = true;
+    });
+    return out;
+  }
+
+  function writeStamps(arr) {
+    var list = [];
+    arr.forEach(function (on, i) { if (on) list.push(String(i)); });
+    store.set(STAMP_KEY, list.join(','));
+  }
+
+  function renderStamps(arr) {
+    var count = 0;
+    stampBtns.forEach(function (btn, i) {
+      var on = !!arr[i];
+      if (on) count++;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    });
+    stampCount.textContent = count + ' / 3';
+    stampStatus.textContent = STAMP_MSG[count];
+  }
+
+  var stampState = readStamps();
+  renderStamps(stampState);
+  stampBtns.forEach(function (btn, i) {
+    btn.addEventListener('click', function () {
+      stampState[i] = !stampState[i];
+      writeStamps(stampState);
+      renderStamps(stampState);
+    });
+  });
+
+  /* ---------- 상품(요금제) · 쿠폰 ---------- */
+  var COUPON_CODE = 'AGAIN3000';
+  var COUPON_AMOUNT = 3000;
+  var ACCOUNT_BANK = '하나은행';
+  var ACCOUNT_NUMBER = '392-910397-03007';
+  var ACCOUNT_HOLDER = '강동철';
+  var ACCOUNT_LINE = ACCOUNT_BANK + ' ' + ACCOUNT_NUMBER + ' (예금주: ' + ACCOUNT_HOLDER + ')';
+  var COUPON_HINT = '재방문 쿠폰 AGAIN3000을 입력하면 -3,000원이 즉시 차감됩니다.';
+  var DEFAULT_PLAN = 'core';
+  var PLANS = {
+    core: { tag: '입문', name: '2027 정미년 핵심 총운', price: 10000 },
+    full: { tag: '인기', name: '종합 사주 + 12개월 상세', price: 29000 },
+    match: { tag: '궁합', name: '연인 · 부부 · 동업자 궁합', price: 25000 },
+    deep: { tag: '심층', name: '1:1 고민 Q&A · 택일', price: 45000 }
+  };
+
+  var won = function (n) { return String(n).replace(/\B(?=(\d{3})+(?!\d))/g, ','); };
+  var form = $('#apply-form');
+  var couponApplied = false;
+  var couponInput = $('#f-coupon');
+  var couponApplyBtn = $('#coupon-apply');
+  var couponStatus = $('#coupon-status');
+  var partnerBox = $('#partner-box');
+  var pickNote = $('#pick-note');
+
+  function planOf(key) { return PLANS[key] || PLANS[DEFAULT_PLAN]; }
+
+  function currentPlanKey() {
+    var checked = form.querySelector('input[name="plan"]:checked');
+    return checked && PLANS[checked.value] ? checked.value : DEFAULT_PLAN;
+  }
+
+  function discount() { return couponApplied ? COUPON_AMOUNT : 0; }
+
+  function finalPrice(plan) { return Math.max(0, plan.price - discount()); }
+
+  function updatePlan() {
+    var key = currentPlanKey();
+    var plan = planOf(key);
+    var pay = finalPrice(plan);
+    var listText = won(plan.price) + '원';
+    var payAmount = $('#pay-amount');
+    var barAmount = $('#bar-amount');
+    var barLabel = $('#bar-label');
+
+    $('#pay-plan').textContent = '[' + plan.tag + '] ' + plan.name;
+
+    payAmount.innerHTML = won(pay) + '<small>원</small>';
+    barAmount.textContent = won(pay) + '원';
+    barLabel.textContent = couponApplied ? '쿠폰 -3,000원 적용' : '입금 금액';
+
+    $('#pay-list').textContent = listText;
+    var discRow = $('#pay-row-discount');
+    if (couponApplied) {
+      discRow.hidden = false;
+      $('#pay-discount').textContent = '-' + won(COUPON_AMOUNT) + '원 (' + COUPON_CODE + ')';
+    } else {
+      discRow.hidden = true;
+    }
+    store.set('saju-plan', key);
+  }
+
+  function setCouponStatus(kind, text) {
+    couponStatus.textContent = text;
+    couponStatus.classList.toggle('ok', kind === 'ok');
+    couponStatus.classList.toggle('err', kind === 'err');
+  }
+
+  function renderCouponUi() {
+    couponApplyBtn.textContent = couponApplied ? '적용 해제' : '적용';
+    couponApplyBtn.classList.toggle('applied', couponApplied);
+    couponInput.readOnly = couponApplied;
+  }
+
+  function applyCouponCode(raw) {
+    var code = String(raw || '').replace(/\s+/g, '').toUpperCase();
+    if (!code) {
+      couponInput.removeAttribute('aria-invalid');
+      setCouponStatus('', COUPON_HINT);
+      return false;
+    }
+    if (code === COUPON_CODE) {
+      couponApplied = true;
+      couponInput.value = COUPON_CODE;
+      couponInput.removeAttribute('aria-invalid');
+      store.set('saju-coupon', COUPON_CODE);
+      renderCouponUi();
+      updatePlan();
+      setCouponStatus('ok', COUPON_CODE + ' 쿠폰이 적용되었어요 · 결제 금액에서 -' + won(COUPON_AMOUNT) + '원');
+      return true;
+    }
+    couponApplied = false;
+    couponInput.setAttribute('aria-invalid', 'true');
+    store.set('saju-coupon', '');
+    renderCouponUi();
+    updatePlan();
+    setCouponStatus('err', '쿠폰 코드를 확인해 주세요. 재방문 쿠폰 코드는 ' + COUPON_CODE + '입니다.');
+    return false;
+  }
+
+  function clearCoupon() {
+    couponApplied = false;
+    couponInput.removeAttribute('aria-invalid');
+    store.set('saju-coupon', '');
+    renderCouponUi();
+    updatePlan();
+    setCouponStatus('', COUPON_HINT);
+  }
+
+  couponApplyBtn.addEventListener('click', function () {
+    if (couponApplied) { clearCoupon(); couponInput.focus(); return; }
+    applyCouponCode(couponInput.value);
+  });
+
+  couponInput.addEventListener('input', function () {
+    if (couponInput.getAttribute('aria-invalid') === 'true') {
+      couponInput.removeAttribute('aria-invalid');
+      setCouponStatus('', COUPON_HINT);
+    }
+  });
+
+  /* ---------- 상품 선택 · 궁합 상대 입력 ---------- */
+  function syncPartnerBox() {
+    var isMatch = currentPlanKey() === 'match';
+    if (isMatch) {
+      if (partnerBox.hidden) {
+        partnerBox.hidden = false;
+        partnerBox.classList.remove('reveal-in');
+        void partnerBox.offsetWidth;
+        partnerBox.classList.add('reveal-in');
+      }
+    } else {
+      partnerBox.hidden = true;
+      var pb = $('#f-partner-birthdate');
+      if (pb && pb.getAttribute('aria-invalid') === 'true') setErr(pb, 'err-partner-birthdate', false);
+    }
+  }
+
+  $$('input[name="plan"]', form).forEach(function (r) {
+    r.addEventListener('change', function () {
+      if (pickNote) pickNote.hidden = true;
+      updatePlan();
+      syncPartnerBox();
+    });
+  });
+
+  function showPickNote(text) {
+    pickNote.textContent = text;
+    pickNote.hidden = false;
+    pickNote.classList.remove('pick-in');
+    void pickNote.offsetWidth;
+    pickNote.classList.add('pick-in');
+  }
+
+  function closestPlan(node) {
+    var n = node;
+    while (n && n !== form) {
+      if (n.classList && n.classList.contains('plan')) return n;
+      n = n.parentElement;
+    }
+    return null;
+  }
+
+  function goPlan(key) {
+    if (!PLANS[key]) return;
+    var el = form.querySelector('input[name="plan"][value="' + key + '"]');
+    if (el) el.checked = true;
+    updatePlan();
+    syncPartnerBox();
+    showPickNote('[' + PLANS[key].tag + '] ' + PLANS[key].name + ' 상품을 선택했어요. 아래에서 정보를 입력해 주세요.');
+    setTab('apply', { keepScroll: true });
+    var planBody = el ? closestPlan(el) : null;
+    if (planBody && planBody.scrollIntoView) {
+      window.setTimeout(function () {
+        planBody.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      }, 40);
+    } else {
+      window.scrollTo(0, 0);
+    }
+  }
+
+  $$('[data-goto]').forEach(function (el) {
+    el.addEventListener('click', function () { setTab(el.dataset.goto); });
+  });
+
+  $$('[data-goto-plan]').forEach(function (el) {
+    el.addEventListener('click', function () { goPlan(el.dataset.gotoPlan); });
+  });
+
+  /* ---------- 출생시간 모름 ---------- */
+  var timeInput = $('#f-birthtime');
+  var timeBtn = $('#time-unknown');
+  var timeHint = $('#time-hint');
+  var HINT_DEFAULT = '태어난 시각을 모르면 ‘모름’을 눌러 주세요. 시간을 모르는 경우 시주를 제외하고 풀이합니다.';
+  var HINT_UNKNOWN = '출생시간을 ‘모름’으로 접수합니다. 시주 없이 연·월·일주로 풀이합니다.';
+
+  function setTimeUnknown(on) {
+    timeBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    timeInput.disabled = on;
+    if (on) timeInput.value = '';
+    timeHint.textContent = on ? HINT_UNKNOWN : HINT_DEFAULT;
+    store.set('saju-time-unknown', on ? 'true' : 'false');
+  }
+
+  timeBtn.addEventListener('click', function () {
+    setTimeUnknown(timeBtn.getAttribute('aria-pressed') !== 'true');
+  });
+
+  /* ---------- 입력값 세션 저장 · 복원 ---------- */
+  var FIELD_NAMES = ['name', 'birthdate', 'birthtime', 'partner-birthdate', 'concern', 'contact'];
+  var RADIO_NAMES = ['plan', 'gender', 'calendar', 'relation'];
+
+  function saveField(el) {
+    if (!el || !el.name) return;
+    if (el.type === 'radio') {
+      if (el.checked) store.set('saju-' + el.name, el.value);
+      return;
+    }
+    store.set('saju-' + el.name, el.value);
+  }
+
+  function clearErrFor(el) {
+    if (!el || !el.id) return;
+    if (el.id === 'f-name') setErr($('#f-name'), 'err-name', false);
+    else if (el.id === 'f-birthdate') setErr($('#f-birthdate'), 'err-birthdate', false);
+    else if (el.id === 'f-partner-birthdate') setErr($('#f-partner-birthdate'), 'err-partner-birthdate', false);
+    else if (el.id === 'f-contact') setErr($('#f-contact'), 'err-contact', false);
+  }
+
+  form.addEventListener('input', function (e) {
+    saveField(e.target);
+    clearErrFor(e.target);
+  });
+  form.addEventListener('change', function (e) {
+    saveField(e.target);
+    clearErrFor(e.target);
+  });
+
+  function restore() {
+    RADIO_NAMES.forEach(function (name) {
+      var v = store.get('saju-' + name);
+      if (!v) return;
+      var el = form.querySelector('input[name="' + name + '"][value="' + String(v).replace(/"/g, '\\"') + '"]');
+      if (el) el.checked = true;
+    });
+    FIELD_NAMES.forEach(function (name) {
+      var v = store.get('saju-' + name);
+      if (v == null) return;
+      var el = form.querySelector('[name="' + name + '"]');
+      if (el) el.value = v;
+    });
+    setTimeUnknown(store.get('saju-time-unknown') === 'true');
+    if (store.get('saju-coupon') === COUPON_CODE) {
+      couponApplied = true;
+      couponInput.value = COUPON_CODE;
+      renderCouponUi();
+      setCouponStatus('ok', COUPON_CODE + ' 쿠폰이 적용되어 있어요 · 결제 금액에서 -' + won(COUPON_AMOUNT) + '원');
+    } else {
+      couponApplied = false;
+      renderCouponUi();
+      setCouponStatus('', COUPON_HINT);
+    }
+    updatePlan();
+    syncPartnerBox();
+  }
+
+  /* ---------- 검증 ---------- */
+  function setErr(input, errId, on, msg) {
+    var err = $('#' + errId);
+    if (on) {
+      input.setAttribute('aria-invalid', 'true');
+      if (msg) err.textContent = msg;
+      err.hidden = false;
+    } else {
+      input.removeAttribute('aria-invalid');
+      err.hidden = true;
+    }
+  }
+
+  function validate() {
+    var firstBad = null;
+    var name = $('#f-name');
+    var bd = $('#f-birthdate');
+    var partner = $('#f-partner-birthdate');
+    var ct = $('#f-contact');
+    var key = currentPlanKey();
+
+    if (!name.value.trim()) { setErr(name, 'err-name', true, '성함을 입력해 주세요.'); firstBad = firstBad || name; }
+    else setErr(name, 'err-name', false);
+
+    if (!bd.value) { setErr(bd, 'err-birthdate', true, '생년월일을 선택해 주세요.'); firstBad = firstBad || bd; }
+    else setErr(bd, 'err-birthdate', false);
+
+    if (key === 'match') {
+      if (!partner.value) { setErr(partner, 'err-partner-birthdate', true, '궁합 상품은 상대방 생년월일이 필요해요.'); firstBad = firstBad || partner; }
+      else setErr(partner, 'err-partner-birthdate', false);
+    } else {
+      setErr(partner, 'err-partner-birthdate', false);
+    }
+
+    if (!ct.value.trim()) { setErr(ct, 'err-contact', true, '리포트를 받을 이메일 또는 카카오톡 ID를 적어 주세요.'); firstBad = firstBad || ct; }
+    else setErr(ct, 'err-contact', false);
+
+    if (firstBad) {
+      firstBad.focus({ preventScroll: true });
+      if (firstBad.scrollIntoView) firstBad.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return false;
+    }
+    return true;
+  }
+
+  /* ---------- 데이터 정리 ---------- */
+  var SIKAN = ['자시', '축시', '인시', '묘시', '진시', '사시', '오시', '미시', '신시', '유시', '술시', '해시'];
+
+  function sikanOf(hhmm) {
+    if (!hhmm) return '';
+    var h = parseInt(hhmm.split(':')[0], 10);
+    if (isNaN(h)) return '';
+    return SIKAN[Math.floor(((h + 1) % 24) / 2)];
+  }
+
+  function dateText(iso) {
+    if (!iso) return '';
+    var p = iso.split('-');
+    if (p.length !== 3) return iso;
+    return parseInt(p[0], 10) + '년 ' + parseInt(p[1], 10) + '월 ' + parseInt(p[2], 10) + '일';
+  }
+
+  function timeText() {
+    if (timeBtn.getAttribute('aria-pressed') === 'true') return '모름';
+    if (!timeInput.value) return '모름';
+    var sk = sikanOf(timeInput.value);
+    return timeInput.value + (sk ? ' (' + sk + ')' : '');
+  }
+
+  function collectData() {
+    var key = currentPlanKey();
+    var plan = planOf(key);
+    var isMatch = key === 'match';
+    var pay = finalPrice(plan);
+    var genderEl = form.querySelector('input[name="gender"]:checked');
+    var calEl = form.querySelector('input[name="calendar"]:checked');
+    var relEl = form.querySelector('input[name="relation"]:checked');
+    var listText = won(plan.price) + '원';
+    var payText = won(pay) + '원';
+    var partner = '';
+    if (isMatch) {
+      partner = (relEl ? relEl.value : '연인') + ' · 양력 ' + dateText($('#f-partner-birthdate').value);
+    }
+    return {
+      key: key,
+      tag: plan.tag,
+      planName: plan.name,
+      isMatch: isMatch,
+      price: plan.price,
+      listText: listText,
+      discount: discount(),
+      payText: payText,
+      name: $('#f-name').value.trim(),
+      gender: genderEl ? genderEl.value : '여성',
+      calendar: calEl ? calEl.value : '양력',
+      birth: dateText($('#f-birthdate').value),
+      birthTime: timeText(),
+      partner: partner,
+      concern: $('#f-concern').value.trim() || '직접 적지 않음',
+      contact: $('#f-contact').value.trim()
+    };
+  }
+
+  /* ---------- 모달 ---------- */
+  var layer = $('#modal-layer');
+  var modalCard = $('#modal-card');
+  var copyBtn = $('#copy-btn');
+  var copyStatus = $('#copy-status');
+  var copyTextEl = $('#copy-text');
+  var modalFlowGuide = $('#modal-flow-guide');
+  var chatHintEl = $('#chat-hint');
+  var toastEl = $('#toast');
+  var toastTimer = null;
+  var lastFocus = null;
+  var COPY_LABEL = '신청 문구 복사';
+  var COPY_LABEL_DONE = '복사 완료 ✓';
+  var COPY_DONE_MSG = '✓ 복사 완료! 이제 오픈채팅에서 붙여넣기 해 주세요';
+  var CHAT_AUTO_COPIED_MSG = '신청 문구도 함께 복사했어요! 오픈채팅에서 붙여넣기 해 주세요.';
+  var CHAT_HINT_DEFAULT = '버튼을 누르면 신청 문구가 자동으로 한 번 더 복사돼요. 오픈채팅 채팅창을 길게 눌러 붙여넣기 해 주세요.';
+
+  function showToast(msg, kind) {
+    if (!toastEl) return;
+    toastEl.textContent = msg;
+    toastEl.classList.toggle('ok', kind === 'ok');
+    toastEl.classList.add('show');
+    if (toastTimer) window.clearTimeout(toastTimer);
+    toastTimer = window.setTimeout(function () { toastEl.classList.remove('show'); }, 3400);
+  }
+
+  function fillSummary(d) {
+    $('#sum-plan').textContent = '[' + d.tag + '] ' + d.planName;
+    $('#sum-list').textContent = d.listText;
+    var discRow = $('#sum-discount-row');
+    if (d.discount > 0) {
+      discRow.hidden = false;
+      $('#sum-discount').textContent = '-' + won(d.discount) + '원 (' + COUPON_CODE + ')';
+    } else {
+      discRow.hidden = true;
+    }
+    $('#sum-pay').textContent = d.payText;
+    var pRow = $('#sum-partner-row');
+    if (d.isMatch) {
+      pRow.hidden = false;
+      $('#sum-partner').textContent = d.partner;
+    } else {
+      pRow.hidden = true;
+    }
+    $('#sum-name').textContent = d.name + ' (' + d.gender + ')';
+    $('#sum-birth').textContent = d.calendar + ' ' + d.birth;
+    $('#sum-time').textContent = d.birthTime === '모름' ? '모름 (시주 제외)' : d.birthTime;
+    $('#sum-concern').textContent = d.concern;
+    $('#sum-contact').textContent = d.contact;
+  }
+
+  function buildCopyText(d) {
+    var lines = ['[월하사주] 사주 리포트 신청'];
+    lines.push('· 상품: [' + d.tag + '] ' + d.planName);
+    lines.push('· 상품 금액: ' + d.listText);
+    if (d.discount > 0) {
+      lines.push('· 쿠폰 할인: -' + won(d.discount) + '원 (' + COUPON_CODE + ')');
+    }
+    lines.push('· 입금 금액: ' + d.payText);
+    lines.push('· 이름: ' + d.name + ' (' + d.gender + ')');
+    lines.push('· 생년월일: ' + d.calendar + ' ' + d.birth);
+    lines.push('· 출생시간: ' + (d.birthTime === '모름' ? '모름' : d.birthTime));
+    if (d.isMatch) lines.push('· 궁합 상대: ' + d.partner);
+    lines.push('· 가장 궁금한 고민: ' + d.concern);
+    lines.push('· 연락처: ' + d.contact);
+    lines.push('· 입금 계좌: ' + ACCOUNT_LINE);
+    lines.push('');
+    lines.push('위 내용으로 월하사주에 사주 리포트를 신청합니다. 입금 후 이 메시지에 회신 부탁드려요.');
+    return lines.join('\n');
+  }
+
+  function resetCopyUi() {
+    copyBtn.textContent = COPY_LABEL;
+    copyBtn.classList.remove('copied');
+    copyStatus.textContent = '';
+    copyStatus.classList.remove('ok');
+    copyTextEl.scrollTop = 0;
+    if (modalFlowGuide) modalFlowGuide.classList.remove('step1-done');
+    if (chatHintEl) chatHintEl.textContent = CHAT_HINT_DEFAULT;
+  }
+
+  function openModal(d) {
+    fillSummary(d);
+    copyTextEl.textContent = buildCopyText(d);
+    resetCopyUi();
+    lastFocus = document.activeElement;
+    layer.hidden = false;
+    document.body.classList.add('modal-open');
+    copyBtn.focus();
+  }
+
+  function closeModal() {
+    if (layer.hidden) return;
+    layer.hidden = true;
+    document.body.classList.remove('modal-open');
+    if (lastFocus && typeof lastFocus.focus === 'function') lastFocus.focus();
+  }
+
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var okForm = validate();
+    var raw = couponInput.value.trim();
+    var couponOk = true;
+    if (raw && !couponApplied) couponOk = applyCouponCode(raw);
+    if (!okForm) return;
+    if (!couponOk) {
+      couponInput.focus({ preventScroll: true });
+      var cbox = $('#coupon-box');
+      if (cbox && cbox.scrollIntoView) cbox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      return;
+    }
+    openModal(collectData());
+  });
+
+  $$('[data-close]', layer).forEach(function (el) {
+    el.addEventListener('click', closeModal);
+  });
+
+  document.addEventListener('keydown', function (e) {
+    if (layer.hidden) return;
+    if (e.key === 'Escape') { e.preventDefault(); closeModal(); return; }
+    if (e.key === 'Tab') {
+      var f = $$('button, [href], input, select, textarea', modalCard).filter(function (el) {
+        return !el.disabled && el.offsetParent !== null;
+      });
+      if (!f.length) return;
+      var first = f[0];
+      var last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  /* ---------- 복사 (선택 영역 + execCommand, 실패 시 문구 전체 선택 안내) ---------- */
+  function legacyCopy(text, refocusEl) {
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.setAttribute('readonly', '');
+    ta.style.position = 'fixed';
+    ta.style.top = '0';
+    ta.style.left = '0';
+    ta.style.width = '1px';
+    ta.style.height = '1px';
+    ta.style.padding = '0';
+    ta.style.border = '0';
+    ta.style.opacity = '0';
+    ta.style.fontSize = '16px';
+    document.body.appendChild(ta);
+    var ok = false;
+    try {
+      try { ta.focus({ preventScroll: true }); } catch (e1) { ta.focus(); }
+      ta.select();
+      ta.setSelectionRange(0, text.length);
+      ok = document.execCommand('copy');
+    } catch (e) {
+      ok = false;
+    }
+    document.body.removeChild(ta);
+    if (ok && refocusEl && typeof refocusEl.focus === 'function') {
+      try { refocusEl.focus({ preventScroll: true }); } catch (e2) { refocusEl.focus(); }
+    }
+    return ok;
+  }
+
+  function selectCopyText() {
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(copyTextEl);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    } catch (e) {}
+  }
+
+  function markCopiedUi() {
+    copyBtn.textContent = COPY_LABEL_DONE;
+    copyBtn.classList.add('copied');
+    copyStatus.textContent = COPY_DONE_MSG;
+    copyStatus.classList.add('ok');
+    if (modalFlowGuide) modalFlowGuide.classList.add('step1-done');
+    if (chatHintEl) chatHintEl.textContent = '이제 아래 오픈채팅 버튼을 눌러 채팅창에 길게 눌러 붙여넣기 해 주세요.';
+  }
+
+  function onCopied(ok) {
+    if (ok) {
+      markCopiedUi();
+      showToast(COPY_DONE_MSG, 'ok');
+    } else {
+      selectCopyText();
+      copyStatus.textContent = '자동 복사가 어려웠어요. 위 문구를 길게 눌러 전체를 선택한 뒤 복사해 주세요.';
+      copyStatus.classList.remove('ok');
+      showToast('자동 복사가 어려웠어요. 위 문구를 길게 눌러 직접 복사해 주세요.');
+    }
+  }
+
+  copyBtn.addEventListener('click', function () {
+    var text = copyTextEl.textContent || '';
+    onCopied(legacyCopy(text, copyBtn));
+  });
+
+  /* ---------- 오픈채팅 버튼 : 클릭 시 신청 문구 자동 복사(실수 방지 안전장치) ---------- */
+  /* 일반 <a href> 이동을 막지 않도록 e.preventDefault()를 쓰지 않고,
+     클릭 처리 안에서 동기 execCommand('copy')를 먼저 시도한 뒤 실패하면 clipboard API로 한 번 더 시도한다. */
+  function copyApplicationText(text) {
+    var ok = false;
+    try { ok = legacyCopy(text); } catch (e) { ok = false; }
+    if (ok) return true;
+    /* 일반 웹 브라우저에서는 execCommand가 막힌 경우 Clipboard API로 한 번 더 시도한다. */
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      try {
+        var p = navigator.clipboard.writeText(text);
+        if (p && typeof p.catch === 'function') p.catch(function () {});
+      } catch (e2) {}
+      return true;
+    }
+    selectCopyText();
+    return false;
+  }
+
+  function currentApplyCopyText() {
+    var t = copyTextEl.textContent || '';
+    if (t.trim()) return t;
+    /* 아직 확인 모달을 열지 않았어도, 필수 입력값이 다 있으면 현재 입력으로 신청 문구를 만들어 복사한다. */
+    var nameEl = $('#f-name'), bdEl = $('#f-birthdate'), ctEl = $('#f-contact');
+    if (nameEl.value.trim() && bdEl.value && ctEl.value.trim()) {
+      if (currentPlanKey() === 'match' && !$('#f-partner-birthdate').value) return '';
+      return buildCopyText(collectData());
+    }
+    return '';
+  }
+
+  $$('.btn-openchat').forEach(function (link) {
+    link.addEventListener('click', function () {
+      var text = currentApplyCopyText();
+      if (!text) {
+        showToast('아직 작성한 신청 문구가 없어요. 신청서를 다 적고 [신청 내용 확인하기] → [신청 문구 복사] 순서로 보내 주세요.');
+        return;
+      }
+      if (copyApplicationText(text)) {
+        if (!layer.hidden) {
+          markCopiedUi();
+          copyStatus.textContent = CHAT_AUTO_COPIED_MSG;
+          copyStatus.classList.add('ok');
+        }
+        showToast(CHAT_AUTO_COPIED_MSG, 'ok');
+      } else {
+        showToast('자동 복사가 어려웠어요. 신청 문구를 길게 눌러 직접 복사해 주세요.');
+      }
+    });
+  });
+
+  /* ---------- 신청 : 입금 계좌 복사 (execCommand, 실패 시 계좌번호 선택 안내) ---------- */
+  var accountCopyBtn = $('#copy-account-btn');
+  var accountCopyStatus = $('#account-copy-status');
+  var accountNumEl = $('#pay-account-num');
+  var accountCopyTimer = null;
+
+  function selectAccountNumber() {
+    try {
+      var range = document.createRange();
+      range.selectNodeContents(accountNumEl);
+      var sel = window.getSelection();
+      sel.removeAllRanges();
+      sel.addRange(range);
+    } catch (e) {}
+  }
+
+  accountCopyBtn.addEventListener('click', function () {
+    var ok = legacyCopy(ACCOUNT_NUMBER, accountCopyBtn);
+    if (ok) {
+      accountCopyBtn.textContent = '복사됨';
+      accountCopyBtn.classList.add('copied');
+      accountCopyStatus.textContent = '계좌번호 ' + ACCOUNT_NUMBER + '을 복사했어요. 은행 앱에 붙여넣어 입금해 주세요.';
+      accountCopyStatus.classList.add('ok');
+    } else {
+      selectAccountNumber();
+      accountCopyStatus.textContent = '자동 복사가 어려웠어요. 계좌번호 ' + ACCOUNT_NUMBER + '을 길게 눌러 복사해 주세요.';
+      accountCopyStatus.classList.remove('ok');
+    }
+    if (accountCopyTimer) window.clearTimeout(accountCopyTimer);
+    accountCopyTimer = window.setTimeout(function () {
+      accountCopyBtn.textContent = '계좌 복사';
+      accountCopyBtn.classList.remove('copied');
+    }, 2200);
+  });
+
+  /* ---------- 리포트 : 재방문 쿠폰 복사 · 적용 ---------- */
+  var copyCouponBtn = $('#copy-coupon-btn');
+  var couponCopyStatus = $('#coupon-copy-status');
+  var couponCopyTimer = null;
+
+  copyCouponBtn.addEventListener('click', function () {
+    var ok = legacyCopy(COUPON_CODE, copyCouponBtn);
+    if (ok) {
+      copyCouponBtn.textContent = '복사됨';
+      couponCopyStatus.textContent = '쿠폰 코드 AGAIN3000을 복사했어요. 신청 화면의 쿠폰 칸에 붙여넣어 주세요.';
+      couponCopyStatus.classList.add('ok');
+    } else {
+      couponCopyStatus.textContent = '자동 복사가 어려웠어요. 쿠폰 코드 AGAIN3000을 직접 적어 주세요.';
+      couponCopyStatus.classList.remove('ok');
+    }
+    if (couponCopyTimer) window.clearTimeout(couponCopyTimer);
+    couponCopyTimer = window.setTimeout(function () { copyCouponBtn.textContent = '복사'; }, 2200);
+  });
+
+  var useCouponBtn = $('#use-coupon-btn');
+  useCouponBtn.addEventListener('click', function () {
+    applyCouponCode(COUPON_CODE);
+    showPickNote('재방문 쿠폰 ' + COUPON_CODE + '이 적용되었어요 · 결제 금액에서 -' + won(COUPON_AMOUNT) + '원');
+    setTab('apply');
+  });
+
+  /* ---------- 시작 ---------- */
+  restore();
+  renderToday();
+  renderMonth();
+  var savedTab = store.get('saju-tab');
+  var startTab = (savedTab === 'report' || savedTab === 'apply') ? savedTab : 'home';
+  setTab(startTab, { silent: true, keepScroll: true });
+  panels[startTab].classList.add('panel-in');
+})();
+</script>
+</body>
+</html>
